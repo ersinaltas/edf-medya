@@ -2,7 +2,7 @@
    Kullanım: <div data-edf="artistler"></div> veya <div data-edf="program"></div>
    Hız: parça CSS+JS'i içinde taşır (tek istek); aynı sürüm tarayıcıda saklanır, tekrar ziyarette ağ beklenmez. */
 (function () {
-  var V = '3b0f3176f0c091a3acd7c725f89d258f9b7a9a4b';
+  var V = '8d9ad259fd8155829d66cfd7f68b0c996218a4f7';
   var KOK = 'https://cdn.jsdelivr.net/gh/ersinaltas/edf-medya@' + V + '/';
   function oku(ad) { try { var x = JSON.parse(localStorage.getItem('edf:' + ad) || 'null'); return x && x.v === V ? x.h : null; } catch (e) { return null; } }
   function yaz(ad, h) { try { localStorage.setItem('edf:' + ad, JSON.stringify({ v: V, h: h })); } catch (e) {} }

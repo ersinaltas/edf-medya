@@ -1,5 +1,5 @@
 {
- "aktif": 15,
+ "aktif": 16,
  "surumler": [
   {
    "no": 1,
@@ -90,6 +90,12 @@
    "tarih": "2026-12-01 14:10",
    "commit": "3b0f3176f0c091a3acd7c725f89d258f9b7a9a4b",
    "mesaj": "Yarışma: Kayıt Ol butonu kalktı, form doğrudan açık"
+  },
+  {
+   "no": 16,
+   "tarih": "2026-12-01 14:13",
+   "commit": "8d9ad259fd8155829d66cfd7f68b0c996218a4f7",
+   "mesaj": "Yarışma: Şehir isteğe bağlı"
   }
  ]
 }
