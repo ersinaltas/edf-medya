@@ -1,5 +1,5 @@
 {
- "aktif": 19,
+ "aktif": 20,
  "surumler": [
   {
    "no": 1,
@@ -114,6 +114,12 @@
    "tarih": "2026-12-01 16:50",
    "commit": "30bdf1d3083ba78b71fc3aaebbb12317ab58df7c",
    "mesaj": "Güncelle: 6 yeni artist"
+  },
+  {
+   "no": 20,
+   "tarih": "2026-12-01 16:50",
+   "commit": "0d7354e0b9a1b7b3527c349d15b635dded412ba8",
+   "mesaj": "Lindy Hop branşı rengi (programdaki Swing rengi)"
   }
  ]
 }
