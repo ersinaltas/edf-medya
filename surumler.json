@@ -1,5 +1,5 @@
 {
- "aktif": 14,
+ "aktif": 15,
  "surumler": [
   {
    "no": 1,
@@ -84,6 +84,12 @@
    "tarih": "2026-12-01 13:57",
    "commit": "af7332af6f4e2dcd4e407c6a9b93f8316b70adb7",
    "mesaj": "Yarışma: Kids OPEN Salsa / Bachata, branş seçimi; eğitmen örneği Depo Dans / Emre Güler"
+  },
+  {
+   "no": 15,
+   "tarih": "2026-12-01 14:10",
+   "commit": "3b0f3176f0c091a3acd7c725f89d258f9b7a9a4b",
+   "mesaj": "Yarışma: Kayıt Ol butonu kalktı, form doğrudan açık"
   }
  ]
 }

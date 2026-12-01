@@ -4,7 +4,8 @@ En yeni üstte. **Aktif** sürüm sitede görünen. Geri dönmek için: `sh tool
 
 | No | Tarih | Commit | Açıklama |
 |---|---|---|---|
-| **v14 (aktif)** | 2026-12-01 13:57 | `af7332a` | Yarışma: Kids OPEN Salsa / Bachata, branş seçimi; eğitmen örneği Depo Dans / Emre Güler |
+| **v15 (aktif)** | 2026-12-01 14:10 | `3b0f317` | Yarışma: Kayıt Ol butonu kalktı, form doğrudan açık |
+| v14 | 2026-12-01 13:57 | `af7332a` | Yarışma: Kids OPEN Salsa / Bachata, branş seçimi; eğitmen örneği Depo Dans / Emre Güler |
 | v13 | 2026-12-01 12:58 | `c8f3dc9` | Yarışma formu: okul/eğitmen örneği Emre Güler |
 | v12 | 2026-12-01 03:14 | `0d53906` | Yarışmalar sayfası + kayıt formu (Apps Script) |
 | v11 | 2026-11-27 15:14 | `18abec9` | Güncelle: 6 yeni artist; Hande & Ersin öne çıkan |
