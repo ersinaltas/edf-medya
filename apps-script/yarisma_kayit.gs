@@ -21,7 +21,7 @@ var ALAN = {
   ad:          { baslik: 'Ad Soyad',               zorunlu: true,  tur: 'metin' },
   dogum:       { baslik: 'Doğum Tarihi',           zorunlu: true,  tur: 'tarih' },
   okul:        { baslik: 'Dans Okulu / Eğitmen',   zorunlu: false, tur: 'metin' },
-  sehir:       { baslik: 'Şehir',                  zorunlu: true,  tur: 'metin' },
+  sehir:       { baslik: 'Şehir',                  zorunlu: false,  tur: 'metin' },
   tel:         { baslik: 'Telefon',                zorunlu: true,  tur: 'tel' },
   eposta:      { baslik: 'E-posta',                zorunlu: true,  tur: 'eposta' },
   instagram:   { baslik: 'Instagram',              zorunlu: false, tur: 'metin' },

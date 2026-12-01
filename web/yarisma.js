@@ -16,7 +16,7 @@
     ad: { e: 'Ad Soyad', t: 'text', ac: 'name', z: 1 },
     dogum: { e: 'Doğum Tarihi', t: 'date', z: 1 },
     okul: { e: 'Dans Okulu / Eğitmen', t: 'text', z: 0, y: 'Örn. Depo Dans / Emre Güler' },
-    sehir: { e: 'Şehir', t: 'text', ac: 'address-level2', z: 1 },
+    sehir: { e: 'Şehir', t: 'text', ac: 'address-level2', z: 0 },
     tel: { e: 'Telefon', t: 'tel', ac: 'tel', z: 1, y: '05xx xxx xx xx' },
     eposta: { e: 'E-posta', t: 'email', ac: 'email', z: 1 },
     instagram: { e: 'Instagram', t: 'text', z: 0, y: '@kullaniciadi' },
