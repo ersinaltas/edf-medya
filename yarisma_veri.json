@@ -1,10 +1,10 @@
 [
  {
-  "kod": "BK",
-  "ad": "Bachata Solo Kids OPEN",
-  "stil": "Bachata",
+  "kod": "KO",
+  "ad": "Kids OPEN Salsa / Bachata",
+  "stil": "Salsa / Bachata",
   "kategori": "Kids",
-  "aciklama": "Freestyle formatında gerçekleşecek. İlk 6 final yapacak, ilk 3 ödül alacak.",
+  "aciklama": "Salsa ve Bachata branşlarında, solo ve Freestyle formatında gerçekleşecek. Her branşta ilk 6 final yapacak, ilk 3 ödül alacak. İki branşa birden katılabilirsin.",
   "gun": "",
   "saat": "",
   "salon": "",
@@ -45,6 +45,6 @@
   "kontenjan": 0,
   "ucret": "",
   "durum": "acik",
-  "kayit": 1
+  "kayit": 2
  }
 ]

@@ -12,9 +12,10 @@
 
   /* Formda sorulabilecek alanlar (servisteki ALAN listesiyle aynı anahtarlar) */
   var ALAN = {
+    brans: { e: 'Branş', t: 'secim', z: 1 },
     ad: { e: 'Ad Soyad', t: 'text', ac: 'name', z: 1 },
     dogum: { e: 'Doğum Tarihi', t: 'date', z: 1 },
-    okul: { e: 'Dans Okulu / Eğitmen', t: 'text', z: 0, y: 'Örn. Emre Güler' },
+    okul: { e: 'Dans Okulu / Eğitmen', t: 'text', z: 0, y: 'Örn. Depo Dans / Emre Güler' },
     sehir: { e: 'Şehir', t: 'text', ac: 'address-level2', z: 1 },
     tel: { e: 'Telefon', t: 'tel', ac: 'tel', z: 1, y: '05xx xxx xx xx' },
     eposta: { e: 'E-posta', t: 'email', ac: 'email', z: 1 },
@@ -48,6 +49,8 @@
   function alanHtml(y, a) {
     var t = ALAN[a]; if (!t) return '';
     var id = 'yr-' + y.kod + '-' + a;
+    if (t.t === 'secim') return '<div class="al gen"><span class="lb">' + esc(t.e) + ' <em>(birden fazla seçebilirsin)</em></span><div class="sc">' +
+      (y.branslar || []).map(function (b) { return '<label><input type="checkbox" name="' + a + '" value="' + esc(b) + '"><span lang="en">' + esc(b) + '</span></label>'; }).join('') + '</div><span class="hm"></span></div>';
     if (t.t === 'onay') return '<label class="on"><input type="checkbox" name="' + a + '"><span>' + esc(t.e) + '</span></label>';
     var ek = a === 'dogum' ? ' max="' + new Date().toISOString().slice(0, 10) + '" min="1930-01-01"' : '';
     return '<div class="al"><label class="lb" for="' + id + '">' + esc(t.e) + (t.z ? '' : ' <em>(isteğe bağlı)</em>') + '</label>' +
@@ -56,7 +59,8 @@
   }
 
   function kart(y) {
-    var renk = RENK[(y.stil || '').toLocaleLowerCase('tr')] || '#1B2E4A';
+    var rk = String(y.stil || '').split(/\s*[\/,&]\s*/).map(function (s) { return RENK[s.toLocaleLowerCase('tr')]; }).filter(Boolean);
+    var renk = rk[0] || '#1B2E4A', zemin = rk.length > 1 ? 'linear-gradient(120deg,' + rk.join(',') + ')' : renk;
     var acik = y.durum === 'acik';
     var bilgi = [];
     bilgi.push(['Tarih · Saat', y.gun || y.saat ? [y.gun, y.saat].filter(Boolean).join(' · ') : 'Yakında açıklanacak']);
@@ -66,7 +70,7 @@
     var kisa = y.alanlar.filter(function (a) { return ALAN[a] && ALAN[a].t !== 'onay'; });
     var onaylar = y.alanlar.filter(function (a) { return ALAN[a] && ALAN[a].t === 'onay'; });
     return '<article class="k" data-kod="' + esc(y.kod) + '">' +
-      '<div class="kb" style="--k:' + renk + ';--kt:' + (parlak(renk) > 0.6 ? '#1B2E4A' : '#fff') + '"><div class="et">' +
+      '<div class="kb" style="--k:' + zemin + ';--kt:' + (parlak(renk) > 0.6 ? '#1B2E4A' : '#fff') + '"><div class="et">' +
       (y.stil ? '<span lang="en">' + esc(y.stil) + '</span>' : '') + (y.kategori ? '<span lang="en">' + esc(y.kategori) + '</span>' : '') +
       '<span class="d-' + y.durum + '">' + DURUM[y.durum] + '</span></div><h3 lang="en">' + esc(y.ad) + '</h3></div>' +
       '<div class="ki">' + (y.aciklama ? '<p class="ac">' + esc(y.aciklama) + '</p>' : '') +
@@ -116,6 +120,7 @@
       function hata(el, m) { var al = el.closest('.al,.on'); al.classList.add('hata'); var h = al.querySelector('.hm'); if (h) h.textContent = m; if (!ilk) ilk = el; }
       y.alanlar.forEach(function (a) {
         var t = ALAN[a], el = f.querySelector('[name="' + a + '"]'); if (!t || !el) return;
+        if (t.t === 'secim') { veri[a] = [].map.call(f.querySelectorAll('[name="' + a + '"]:checked'), function (x) { return x.value; }); if (!veri[a].length && t.z) hata(el, 'En az bir branş seç.'); return; }
         if (t.t === 'onay') { veri[a] = el.checked; return; }
         var v = el.value.trim(); veri[a] = v;
         if (!v) { if (t.z) hata(el, 'Bu alan zorunlu.'); return; }

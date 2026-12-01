@@ -17,6 +17,7 @@ var AYAR = {
 
 /* Formda sorulabilecek alanlar. Yarışmalar sekmesindeki "Alanlar" sütununa bu anahtarlar yazılır. */
 var ALAN = {
+  brans:       { baslik: 'Branş',                  zorunlu: true,  tur: 'secim' },  /* seçenekler: Yarışmalar → Branşlar */
   ad:          { baslik: 'Ad Soyad',               zorunlu: true,  tur: 'metin' },
   dogum:       { baslik: 'Doğum Tarihi',           zorunlu: true,  tur: 'tarih' },
   okul:        { baslik: 'Dans Okulu / Eğitmen',   zorunlu: false, tur: 'metin' },
@@ -59,6 +60,7 @@ function yarismalar_() {
       yasYili: +al('Yaş Yılı') || 0, gruplar: gruplar,
       alanlar: String(al('Alanlar') || '').split(',').map(kirp_).filter(function (a) { return ALAN[a]; }),
       sonKayit: son instanceof Date ? Utilities.formatDate(son, AYAR.SAAT_DILIMI, 'yyyy-MM-dd') : kirp_(son),
+      branslar: String(al('Branşlar') || '').split(';').map(kirp_).filter(String),
       kontenjan: +al('Kontenjan') || 0, ucret: kirp_(al('Ücret')), durum: kirp_(al('Durum')) || 'Açık',
       sekme: kirp_(al('Kayıt Sekmesi')) || kirp_(al('Kod')), sira: +al('Sıra') || 99
     };
@@ -111,7 +113,7 @@ function doGet() {
     var say = kayitSayisi_(y);
     return {
       kod: y.kod, ad: y.ad, stil: y.stil, kategori: y.kategori, aciklama: y.aciklama, gun: y.gun, saat: y.saat, salon: y.salon,
-      yasYili: y.yasYili, gruplar: y.gruplar, alanlar: y.alanlar, sonKayit: y.sonKayit, kontenjan: y.kontenjan, ucret: y.ucret,
+      yasYili: y.yasYili, gruplar: y.gruplar, alanlar: y.alanlar, branslar: y.branslar, sonKayit: y.sonKayit, kontenjan: y.kontenjan, ucret: y.ucret,
       durum: durum_(y, say), kayit: say.toplam, grupKayit: say.gruplar
     };
   });
@@ -135,6 +137,11 @@ function doPost(e) {
     var v = istek.veri || {}, satir = {}, grup = '';
     for (var i = 0; i < y.alanlar.length; i++) {
       var a = y.alanlar[i], t = ALAN[a], deger = v[a];
+      if (t.tur === 'secim') {
+        var secilen = (Array.isArray(deger) ? deger : [deger]).map(kirp_).filter(function (x) { return y.branslar.indexOf(x) >= 0; });
+        if (!secilen.length && t.zorunlu) return hata_(t.baslik + ' seçmelisin.');
+        satir[t.baslik] = secilen.join(', '); continue;
+      }
       if (t.tur === 'onay') { satir[t.baslik] = deger === true || deger === 'evet' ? 'Evet' : 'Hayır'; continue; }
       deger = kirp_(deger).slice(0, 200);
       if (!deger) { if (t.zorunlu) return hata_(t.baslik + ' boş bırakılamaz.'); satir[t.baslik] = ''; continue; }
