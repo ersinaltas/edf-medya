@@ -38,7 +38,7 @@
 #edf-yr .not{font-size:12px;font-weight:700;opacity:.6;margin-top:10px}
 
 /* form */
-#edf-yr form{display:none;margin-top:18px;border-top:2px dashed var(--ln);padding-top:18px}
+#edf-yr form{display:block;margin-top:4px;border-top:2px dashed var(--ln);padding-top:18px}
 #edf-yr .k.acik form{display:block}
 #edf-yr .fg{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}
 #edf-yr .al{display:flex;flex-direction:column;gap:6px}

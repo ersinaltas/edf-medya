@@ -76,7 +76,7 @@
       '<div class="ki">' + (y.aciklama ? '<p class="ac">' + esc(y.aciklama) + '</p>' : '') +
       '<div class="bl">' + bilgi.map(function (b) { return '<div><small>' + b[0] + '</small><b>' + esc(b[1]) + '</b></div>'; }).join('') + '</div>' +
       (y.gruplar.length ? '<div class="yg">' + y.gruplar.map(function (g) { return '<span>' + esc(g.ad) + '</span>'; }).join('') + '</div>' : '') +
-      '<button type="button" class="kk" aria-expanded="false"' + (acik ? '' : ' disabled') + '>' + (acik ? 'Kayıt Ol <i>›</i>' : DURUM[y.durum]) + '</button>' +
+      (acik ? '' : '<button type="button" class="kk" disabled>' + DURUM[y.durum] + '</button>') +
       (y.gruplar.length && y.yasYili ? '<div class="not">Yaş grubu doğum yılına göre otomatik belirlenir (' + y.yasYili + ' − doğum yılı).</div>' : '') +
       (acik ? '<form novalidate><div class="fg">' + kisa.map(function (a) { return alanHtml(y, a); }).join('') +
         '<input class="hp" type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">' +
@@ -99,10 +99,6 @@
 
   function bagla(k, y) {
     var f = k.querySelector('form'), dg = f && f.querySelector('[name=dogum]'), gr = f && f.querySelector('.gr');
-    k.querySelector('.kk').addEventListener('click', function () {
-      var a = !k.classList.contains('acik'); k.classList.toggle('acik', a); this.setAttribute('aria-expanded', a);
-      if (a) { var i = f && f.querySelector('input:not(.hp)'); if (i) setTimeout(function () { i.focus({ preventScroll: true }); }, 50); }
-    });
     if (!f) return;
     var lnk = f.querySelector('.lnk'); if (lnk) lnk.addEventListener('click', function (e) { e.preventDefault(); f.querySelector('.kv').classList.toggle('v'); });
     if (dg && gr) dg.addEventListener('input', function () {
@@ -154,7 +150,7 @@
     var yeni = JSON.stringify(liste);
     if (yeni === imza) return;
     /* biri formu dolduruyorsa sayfayı altından çekip alma */
-    if (imza && R.querySelector('.k.acik form input:not(.hp):not([type=checkbox])') && [].some.call(R.querySelectorAll('.k.acik form input'), function (i) { return i.value && i.type !== 'checkbox'; })) return;
+    if (imza && [].some.call(R.querySelectorAll('.k form input'), function (i) { return i.value && i.type !== 'checkbox'; })) return;
     imza = yeni;
     var kat = []; liste.forEach(function (y) { if (y.kategori && kat.indexOf(y.kategori) < 0) kat.push(y.kategori); });
     fl.hidden = kat.length < 2 || liste.length < 4;
