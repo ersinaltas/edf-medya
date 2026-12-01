@@ -29,6 +29,8 @@ var ALAN = {
   veli_ad:     { baslik: 'Veli Ad Soyad',          zorunlu: true,  tur: 'metin' },
   veli_tel:    { baslik: 'Veli Telefon',           zorunlu: true,  tur: 'tel' },
   veli_eposta: { baslik: 'Veli E-posta',           zorunlu: true,  tur: 'eposta' },
+  vy_tel:      { baslik: 'Telefon (Veli / Yarışmacı)', zorunlu: true, tur: 'tel' },
+  vy_eposta:   { baslik: 'E-posta (Veli / Yarışmacı)', zorunlu: true, tur: 'eposta' },
   foto_onay:   { baslik: 'Foto/Video Onayı',       zorunlu: false, tur: 'onay' }
 };
 
@@ -195,7 +197,7 @@ function doPost(e) {
 }
 
 function mailler_(y, s, no, grup) {
-  var kime = s['Veli E-posta'] || s['E-posta'];
+  var kime = s['E-posta (Veli / Yarışmacı)'] || s['Veli E-posta'] || s['E-posta'];
   if (AYAR.ONAY_MAILI && kime) {
     MailApp.sendEmail({
       to: kime, name: 'EDF · Eskişehir Dans Festivali',
