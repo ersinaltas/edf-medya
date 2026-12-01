@@ -1,5 +1,5 @@
 {
- "aktif": 13,
+ "aktif": 14,
  "surumler": [
   {
    "no": 1,
@@ -78,6 +78,12 @@
    "tarih": "2026-12-01 12:58",
    "commit": "c8f3dc9d481cb36b075f89ad9ce5b1ed7b3b53b6",
    "mesaj": "Yarışma formu: okul/eğitmen örneği Emre Güler"
+  },
+  {
+   "no": 14,
+   "tarih": "2026-12-01 13:57",
+   "commit": "af7332af6f4e2dcd4e407c6a9b93f8316b70adb7",
+   "mesaj": "Yarışma: Kids OPEN Salsa / Bachata, branş seçimi; eğitmen örneği Depo Dans / Emre Güler"
   }
  ]
 }
