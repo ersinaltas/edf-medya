@@ -1,5 +1,5 @@
 {
- "aktif": 12,
+ "aktif": 13,
  "surumler": [
   {
    "no": 1,
@@ -72,6 +72,12 @@
    "tarih": "2026-12-01 03:14",
    "commit": "0d5390620544a9a1ffe9016c058c8836ac4cff54",
    "mesaj": "Yarışmalar sayfası + kayıt formu (Apps Script)"
+  },
+  {
+   "no": 13,
+   "tarih": "2026-12-01 12:58",
+   "commit": "c8f3dc9d481cb36b075f89ad9ce5b1ed7b3b53b6",
+   "mesaj": "Yarışma formu: okul/eğitmen örneği Emre Güler"
   }
  ]
 }

@@ -4,7 +4,8 @@ En yeni üstte. **Aktif** sürüm sitede görünen. Geri dönmek için: `sh tool
 
 | No | Tarih | Commit | Açıklama |
 |---|---|---|---|
-| **v12 (aktif)** | 2026-12-01 03:14 | `0d53906` | Yarışmalar sayfası + kayıt formu (Apps Script) |
+| **v13 (aktif)** | 2026-12-01 12:58 | `c8f3dc9` | Yarışma formu: okul/eğitmen örneği Emre Güler |
+| v12 | 2026-12-01 03:14 | `0d53906` | Yarışmalar sayfası + kayıt formu (Apps Script) |
 | v11 | 2026-11-27 15:14 | `18abec9` | Güncelle: 6 yeni artist; Hande & Ersin öne çıkan |
 | v10 | 2026-11-25 16:43 | `dfa1bc5` | Hız: CSS/JS parçaya gömüldü (tek istek), yazı tipi beklenmiyor, aynı sürüm tarayıcıda saklanıyor |
 | v9 | 2026-11-20 02:17 | `9750a93` | Güncelle: 6 yeni artist (Aleyna Kahyaoğlu, Mert Erkul, Murathan Çelik, Engin Orhan, Melisa Sahra Katılmış, Sezgin Özaslan); Promoter branşı |
