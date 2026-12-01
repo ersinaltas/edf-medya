@@ -9,6 +9,7 @@ python3 tools/sayfa_uret.py parca sayfalar/artistler.html
 python3 tools/ekip_uret.py sayfalar/ekip.html
 python3 tools/program_cek.py
 python3 tools/program_sayfa.py sayfalar/program.html
+python3 tools/yarisma_sayfa.py sayfalar/yarismalar.html
 git add -A
 gitc "$1" || true
 git push -q origin main

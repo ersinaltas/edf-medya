@@ -37,3 +37,10 @@ jsDelivr bir repoyu en fazla 50 MB sunuyor, bu yüzden medya birden fazla repoya
 Her artistin hangi depoda olduğu `artistler.json`'daki `depo` alanında. Mevcut artist kendi deposunda kalır, yeni artist aktif depoya gider. Aktif depo ~45 MB'a gelince yeni repo açılır (`edf-medya-3`), `depolar.json`'a eklenip `aktif` güncellenir. `tools/depo_yayinla.py` ek depoları gönderip sürümlerini yazar, `yayinla.sh` bunu kendisi çağırır.
 
 jsDelivr sınırı: repo 50 MB, dosya 20 MB. Kalite ayarı (540×960, CRF 30) Ersin'in onayıyla sabit, daha fazla sıkıştırılmayacak.
+
+## Yarışmalar (kayıt formu)
+- Sayfa: `sayfalar/yarismalar.html` (`tools/yarisma_sayfa.py` üretir; `web/yarisma.css` + `web/yarisma.js` içine gömülür). ikas kodu: `<div data-edf="yarismalar">` + yükleyici.
+- Yarışma bilgileri ve kayıtlar: info@edfturkey.com'daki **kapalı** "EDF 2027 Yarışma Kayıtları" tablosu. Sitenin okuduğu/yazdığı tek yer bu tablodaki Apps Script servisi (`apps-script/yarisma_kayit.gs`, adres `program_ayar.json → yarisma_api`).
+- GET: yarışma bilgisi + kayıt sayısı (isim yok). POST: kaydı doğrular (yaş grubu = Yaş Yılı − doğum yılı, çift kayıt, son tarih, kontenjan), sekmeye yazar, `KOD-001` döner.
+- Kod değişirse: Apps Script'e yapıştır → Dağıt → Dağıtımları yönet → ✏️ → Yeni sürüm (adres aynı kalır).
+- Önizleme: https://ersinaltas.github.io/edf-medya/onizleme/yarismalar.html
