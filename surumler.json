@@ -1,5 +1,5 @@
 {
- "aktif": 11,
+ "aktif": 12,
  "surumler": [
   {
    "no": 1,
@@ -66,6 +66,12 @@
    "tarih": "2026-11-27 15:14",
    "commit": "18abec9dbbb09672617605251abcd8bb8f7802e6",
    "mesaj": "Güncelle: 6 yeni artist; Hande & Ersin öne çıkan"
+  },
+  {
+   "no": 12,
+   "tarih": "2026-12-01 03:14",
+   "commit": "0d5390620544a9a1ffe9016c058c8836ac4cff54",
+   "mesaj": "Yarışmalar sayfası + kayıt formu (Apps Script)"
   }
  ]
 }
