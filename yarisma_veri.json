@@ -32,6 +32,7 @@
    }
   ],
   "alanlar": [
+   "brans",
    "ad",
    "dogum",
    "okul",
@@ -40,6 +41,10 @@
    "vy_tel",
    "vy_eposta",
    "foto_onay"
+  ],
+  "branslar": [
+   "Salsa",
+   "Bachata"
   ],
   "sonKayit": "",
   "kontenjan": 0,
