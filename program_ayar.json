@@ -2,5 +2,6 @@
  "sheet_id": "1tR1sxrina5-M3ALYV5WgrvJ45oZKheAwt_NkDrEE8wQ",
  "rozet": "TASLAK · EĞİTMENLER AÇIKLANACAK",
  "dipnot": "* Program taslaktır; salon, saat ve eğitmen bilgileri değişebilir. Yarışma kategorileri belirtilen saatten erken başlayabilir.",
- "yil": 2027
+ "yil": 2027,
+ "yarisma_api": "https://script.google.com/macros/s/AKfycbx82pZatVdI2YAZGF__34yzxJoa6nTSMFxBIcKXZB684m2c1bFvjNC6MEulLqkgM0ZQXg/exec"
 }
