@@ -1,5 +1,5 @@
 {
- "aktif": 17,
+ "aktif": 18,
  "surumler": [
   {
    "no": 1,
@@ -102,6 +102,12 @@
    "tarih": "2026-12-01 14:14",
    "commit": "c978f268ae4b12c6073e23a12c5fc98ff3e034fa",
    "mesaj": "Yarışma: başlık altındaki açıklama cümlesi kaldırıldı"
+  },
+  {
+   "no": 18,
+   "tarih": "2026-12-01 14:19",
+   "commit": "c25aa4fda613246500860d0df979c76978be4ef7",
+   "mesaj": "Yarışma: servis v3 (branş seçimi) gömülü kopyaya alındı"
   }
  ]
 }
