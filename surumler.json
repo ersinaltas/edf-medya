@@ -1,5 +1,5 @@
 {
- "aktif": 16,
+ "aktif": 17,
  "surumler": [
   {
    "no": 1,
@@ -96,6 +96,12 @@
    "tarih": "2026-12-01 14:13",
    "commit": "8d9ad259fd8155829d66cfd7f68b0c996218a4f7",
    "mesaj": "Yarışma: Şehir isteğe bağlı"
+  },
+  {
+   "no": 17,
+   "tarih": "2026-12-01 14:14",
+   "commit": "c978f268ae4b12c6073e23a12c5fc98ff3e034fa",
+   "mesaj": "Yarışma: başlık altındaki açıklama cümlesi kaldırıldı"
   }
  ]
 }

@@ -4,7 +4,8 @@ En yeni üstte. **Aktif** sürüm sitede görünen. Geri dönmek için: `sh tool
 
 | No | Tarih | Commit | Açıklama |
 |---|---|---|---|
-| **v16 (aktif)** | 2026-12-01 14:13 | `8d9ad25` | Yarışma: Şehir isteğe bağlı |
+| **v17 (aktif)** | 2026-12-01 14:14 | `c978f26` | Yarışma: başlık altındaki açıklama cümlesi kaldırıldı |
+| v16 | 2026-12-01 14:13 | `8d9ad25` | Yarışma: Şehir isteğe bağlı |
 | v15 | 2026-12-01 14:10 | `3b0f317` | Yarışma: Kayıt Ol butonu kalktı, form doğrudan açık |
 | v14 | 2026-12-01 13:57 | `af7332a` | Yarışma: Kids OPEN Salsa / Bachata, branş seçimi; eğitmen örneği Depo Dans / Emre Güler |
 | v13 | 2026-12-01 12:58 | `c8f3dc9` | Yarışma formu: okul/eğitmen örneği Emre Güler |
