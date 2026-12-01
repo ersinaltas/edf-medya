@@ -1,6 +1,6 @@
 # EDF 2027 Artist Listesi
 
-Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **107** afiş, **33** öne çıkan.
+Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **113** afiş, **33** öne çıkan.
 
 | Branş | Artist | Öne çıkan | Drive ID |
 |---|---|---|---|
@@ -14,12 +14,16 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **107** afiş, *
 | Bachata | BURAK & BEGÜM | ☑️ | `1iOniWJ0iWP525zmkndbEadmeuURi5XWw` |
 | Bachata | BUSE DUYAR |  | `1oRkW5vgseG21Oy22HYaTKKs8BOhroHpR` |
 | Bachata | ELİF & ERKAN |  | `1kAC8WPUey5GbVCb0ryhHqthl6KMMt3R8` |
+| Bachata | EMRE GÜLER |  | `1hDLd9HzPDyXGtvltBVF279EoquMFtYif` |
 | Bachata | GÖRKEM & ZEYNEP | ☑️ | `1VH1Rk56bc6B_C2rSdNrAq4tn39s9RWr7` |
 | Bachata | GÜLÇİN AYDOĞAN |  | `1R2YgaM5ArzJTYZut2OEevsa_i92XGRfb` |
 | Bachata | GÜRKAN KAYRA |  | `1f1nTwKbUEhXCeVXSZTa6SGVtTODieXWv` |
+| Bachata | HASAN GENİŞ |  | `1AU1RlekMmLwxd74XaZ3gds96wu1IFnSv` |
 | Bachata | HILLGATO |  | `1lIxfm9GVZkOPejgkLcEmi9BlDtiLeNZq` |
 | Bachata | HÜSEYİN & BAŞAK |  | `1UMvwiyK14TbSeG60mZP2w8sHIaWx3FZh` |
+| Bachata | KENAN AYDIN |  | `1RO5A4Ppu_J3Cd1rwMrnTfCAWXV1Qgu8_` |
 | Bachata | KEREM & SUDE | ☑️ | `19O1-9XiKyfnQt1UBeYkohasP3T0IDSep` |
+| Bachata | KUTSAL ZEREN |  | `1VBiIFx8vPoiIofQ_fHPDW5B2J-sqjSDT` |
 | Bachata | MERT CAN & ECEMSU |  | `1_Shv7t0tYT09GYZlyCpmju-muFtyk5hJ` |
 | Bachata | MERT ERKUL |  | `1oKURx81hReH6Y0a1XHfkMGIN-31J5zSj` |
 | Bachata | MERT GENÇOĞUZ | ☑️ | `1YzbyBSslTXXV99ZiIo-qhmMQthouBPcX` |
@@ -66,6 +70,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **107** afiş, *
 | Kizomba | İRFAN AYIK |  | `1lvhJ68Zl_HnubaQqUgvECGFeyTuSkVJZ` |
 | Kizomba | MOOREA | ☑️ | `13gYynrZMD7zS4FwGKRI7ElFhijRM-bKk` |
 | Kizomba | ÖMER KILIÇGİL | ☑️ | `1Gi655pJdQK_0rDXQUo_993bMGfPpNNhE` |
+| Lindy Hop | NURBANU & MALİK |  | `1Nwt9Fv4vPxIxlHxZV657Jkwg2o9PDN7d` |
 | Oryantal | DİLEK TURAN |  | `177XZ1ywkZqi26aPdzTshfQ2uzY1zgv-m` |
 | Promoter | DOĞUŞ ÜSTÜNER |  | `1U9_x46KivehVJ-1AMc8KjWBX5g2Zm8FP` |
 | Promoter | TUGAY YALÇIN |  | `1bOxsywiDPlMz6eE16W1ydb8KqtYgB_s6` |
@@ -80,6 +85,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **107** afiş, *
 | Salsa | CHICAS DE STELLA BY TUĞÇE ERDOĞAN |  | `1-4-1qjNJ5xGottwjBti6tl6gZUzeWqqH` |
 | Salsa | CUBAN MAMBO | ☑️ | `1wEZhn_LswukuMVMaZlBPL757b5H5UZos` |
 | Salsa | DİLAY & KORAY |  | `1PJ8yDsThS7V5fjopmA3vxP1ZuxOzpWze` |
+| Salsa | EFE & AYŞENUR |  | `1ecXlEOSv6O3BAnUAuftRnr4B-EqeBfC7` |
 | Salsa | EMEK & BÜŞRA | ☑️ | `1ESWPzKTCuNTH4dYCj45uoXCWl77BDr3z` |
 | Salsa | ENGİN ORHAN |  | `1Nv0vVVv3gcG8VCPnCXISU4NRbCAfIBBE` |
 | Salsa | GÖRKEM ÇİTİM |  | `1vdXfNIQQyXu_dv16B4F61Yy_i5MhKl86` |
