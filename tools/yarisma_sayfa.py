@@ -24,7 +24,7 @@ veri = json.dumps({'api': API, 'renkler': renk, 'yarismalar': Y}, ensure_ascii=F
 H = ['<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&display=swap">',
      f'<div id="edf-yr" lang="tr"><style>{css}</style>',
      '<div class="hd"><h2>EDF 2027 <span>Yarışmalar</span></h2>'
-     '<div class="meta">3–7 Şubat 2027 · Tasigo Hotel, Eskişehir. Yarışmanı seç, kaydını buradan yap; kayıt numaran anında gelir.</div></div>',
+     '<div class="meta">3–7 Şubat 2027 · Tasigo Hotel, Eskişehir</div></div>',
      '<div class="fl" role="group" aria-label="Kategoriye göre filtrele" hidden></div>',
      '<div class="ls"></div>',
      '<div class="ft">Sorular için <a href="mailto:info@edfturkey.com">info@edfturkey.com</a>. Kayıt bilgilerin yalnızca organizasyon ekibiyle paylaşılır.</div>',
