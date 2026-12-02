@@ -1,5 +1,5 @@
 {
- "aktif": 21,
+ "aktif": 22,
  "surumler": [
   {
    "no": 1,
@@ -126,6 +126,12 @@
    "tarih": "2026-12-02 14:01",
    "commit": "bbf302ec7e7ca6c8a476f61a970ac84c98379691",
    "mesaj": "Bachata Social World Cup Turkey Qualifier sayfası"
+  },
+  {
+   "no": 22,
+   "tarih": "2026-12-02 14:21",
+   "commit": "a0399bba6978c2d47afaa0b27ecd93ccb8e7d45d",
+   "mesaj": "BSWC: üst satır ikas temasında sarı zemin almasın"
   }
  ]
 }

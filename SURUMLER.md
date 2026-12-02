@@ -4,7 +4,8 @@ En yeni üstte. **Aktif** sürüm sitede görünen. Geri dönmek için: `sh tool
 
 | No | Tarih | Commit | Açıklama |
 |---|---|---|---|
-| **v21 (aktif)** | 2026-12-02 14:01 | `bbf302e` | Bachata Social World Cup Turkey Qualifier sayfası |
+| **v22 (aktif)** | 2026-12-02 14:21 | `a0399bb` | BSWC: üst satır ikas temasında sarı zemin almasın |
+| v21 | 2026-12-02 14:01 | `bbf302e` | Bachata Social World Cup Turkey Qualifier sayfası |
 | v20 | 2026-12-01 16:50 | `0d7354e` | Lindy Hop branşı rengi (programdaki Swing rengi) |
 | v19 | 2026-12-01 16:50 | `30bdf1d` | Güncelle: 6 yeni artist |
 | v18 | 2026-12-01 14:19 | `c25aa4f` | Yarışma: servis v3 (branş seçimi) gömülü kopyaya alındı |
