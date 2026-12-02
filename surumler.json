@@ -1,5 +1,5 @@
 {
- "aktif": 22,
+ "aktif": 23,
  "surumler": [
   {
    "no": 1,
@@ -132,6 +132,12 @@
    "tarih": "2026-12-02 14:21",
    "commit": "a0399bba6978c2d47afaa0b27ecd93ccb8e7d45d",
    "mesaj": "BSWC: üst satır ikas temasında sarı zemin almasın"
+  },
+  {
+   "no": 23,
+   "tarih": "2026-12-02 14:24",
+   "commit": "06174a9a594fdef3a492d143a21ac4d9414babf8",
+   "mesaj": "BSWC: ödül = finalde yarışma hakkı (bilet değil)"
   }
  ]
 }
