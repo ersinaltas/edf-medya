@@ -1,5 +1,5 @@
 {
- "aktif": 20,
+ "aktif": 21,
  "surumler": [
   {
    "no": 1,
@@ -120,6 +120,12 @@
    "tarih": "2026-12-01 16:50",
    "commit": "0d7354e0b9a1b7b3527c349d15b635dded412ba8",
    "mesaj": "Lindy Hop branşı rengi (programdaki Swing rengi)"
+  },
+  {
+   "no": 21,
+   "tarih": "2026-12-02 14:01",
+   "commit": "bbf302ec7e7ca6c8a476f61a970ac84c98379691",
+   "mesaj": "Bachata Social World Cup Turkey Qualifier sayfası"
   }
  ]
 }
