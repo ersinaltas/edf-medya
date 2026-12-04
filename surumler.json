@@ -1,5 +1,5 @@
 {
- "aktif": 23,
+ "aktif": 24,
  "surumler": [
   {
    "no": 1,
@@ -138,6 +138,12 @@
    "tarih": "2026-12-02 14:24",
    "commit": "06174a9a594fdef3a492d143a21ac4d9414babf8",
    "mesaj": "BSWC: ödül = finalde yarışma hakkı (bilet değil)"
+  },
+  {
+   "no": 24,
+   "tarih": "2026-12-04 12:12",
+   "commit": "23f63ba3799e36b5f8e3cd7ed438a8bf20c002a6",
+   "mesaj": "BSWC: tarih 7 Şubat 2027 Pazar"
   }
  ]
 }
