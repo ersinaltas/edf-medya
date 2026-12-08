@@ -1,5 +1,5 @@
 {
- "aktif": 24,
+ "aktif": 25,
  "surumler": [
   {
    "no": 1,
@@ -144,6 +144,12 @@
    "tarih": "2026-12-04 12:12",
    "commit": "23f63ba3799e36b5f8e3cd7ed438a8bf20c002a6",
    "mesaj": "BSWC: tarih 7 Şubat 2027 Pazar"
+  },
+  {
+   "no": 25,
+   "tarih": "2026-12-08 03:02",
+   "commit": "060c047e2e1e79bc9d18c46e848d580f5790dbe1",
+   "mesaj": "Güncelle: 7 yeni artist"
   }
  ]
 }

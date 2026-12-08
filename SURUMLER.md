@@ -4,7 +4,8 @@ En yeni üstte. **Aktif** sürüm sitede görünen. Geri dönmek için: `sh tool
 
 | No | Tarih | Commit | Açıklama |
 |---|---|---|---|
-| **v24 (aktif)** | 2026-12-04 12:12 | `23f63ba` | BSWC: tarih 7 Şubat 2027 Pazar |
+| **v25 (aktif)** | 2026-12-08 03:02 | `060c047` | Güncelle: 7 yeni artist |
+| v24 | 2026-12-04 12:12 | `23f63ba` | BSWC: tarih 7 Şubat 2027 Pazar |
 | v23 | 2026-12-02 14:24 | `06174a9` | BSWC: ödül = finalde yarışma hakkı (bilet değil) |
 | v22 | 2026-12-02 14:21 | `a0399bb` | BSWC: üst satır ikas temasında sarı zemin almasın |
 | v21 | 2026-12-02 14:01 | `bbf302e` | Bachata Social World Cup Turkey Qualifier sayfası |
