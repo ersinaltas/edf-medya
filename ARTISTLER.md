@@ -1,6 +1,6 @@
 # EDF 2027 Artist Listesi
 
-Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **113** afiş, **33** öne çıkan.
+Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **120** afiş, **33** öne çıkan.
 
 | Branş | Artist | Öne çıkan | Drive ID |
 |---|---|---|---|
@@ -15,6 +15,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **113** afiş, *
 | Bachata | BUSE DUYAR |  | `1oRkW5vgseG21Oy22HYaTKKs8BOhroHpR` |
 | Bachata | ELİF & ERKAN |  | `1kAC8WPUey5GbVCb0ryhHqthl6KMMt3R8` |
 | Bachata | EMRE GÜLER |  | `1hDLd9HzPDyXGtvltBVF279EoquMFtYif` |
+| Bachata | ENES BATUHAN AY |  | `1q73gl-XqtklYGjEcLn2TAaXtXWCF-l1P` |
 | Bachata | GÖRKEM & ZEYNEP | ☑️ | `1VH1Rk56bc6B_C2rSdNrAq4tn39s9RWr7` |
 | Bachata | GÜLÇİN AYDOĞAN |  | `1R2YgaM5ArzJTYZut2OEevsa_i92XGRfb` |
 | Bachata | GÜRKAN KAYRA |  | `1f1nTwKbUEhXCeVXSZTa6SGVtTODieXWv` |
@@ -56,6 +57,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **113** afiş, *
 | Hip Hop | FURKAN COŞKUN (SİNCAP) |  | `1QpW9yAkHOen-O_5To-k2igZDLS9IwRJL` |
 | Hip Hop | GUMPOP | ☑️ | `170cFZ-JvH1VKdbrWtv0D1qjIT2LBM1Cg` |
 | Hip Hop | HAYAT |  | `1hVOasrlp4gkBZ-GEURuAA2tv88s2N26J` |
+| Hip Hop | İLAYDA ŞAHİNLİ |  | `1TUZJbD5CUWcRNDLsY3NqPse3U-FEiqhp` |
 | Hip Hop | KAAN YILDIZ |  | `1-YwG51VHI2BgWzbB3ioR1q62lPcQpd_f` |
 | Hip Hop | KÜBRA BACINOĞLU | ☑️ | `1ve87Qlwjvb-mqDAjj9xYW7VIvp38Df5a` |
 | Hip Hop | MESUT GÜNEŞ |  | `1m03sTmiHTYCNLWqCLShU-j2ZlcTPfZ7g` |
@@ -70,9 +72,13 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **113** afiş, *
 | Kizomba | İRFAN AYIK |  | `1lvhJ68Zl_HnubaQqUgvECGFeyTuSkVJZ` |
 | Kizomba | MOOREA | ☑️ | `13gYynrZMD7zS4FwGKRI7ElFhijRM-bKk` |
 | Kizomba | ÖMER KILIÇGİL | ☑️ | `1Gi655pJdQK_0rDXQUo_993bMGfPpNNhE` |
+| Lindy Hop | DUYGU SOYLAN KAYA |  | `1eksQj6lKzk_h3HkpCVEt04zEreasIY4s` |
 | Lindy Hop | NURBANU & MALİK |  | `1Nwt9Fv4vPxIxlHxZV657Jkwg2o9PDN7d` |
+| Lindy Hop | ONUR KAYA |  | `1O8GXBSlY13nPMIUOdOKYbh7OjUmlCV3d` |
+| Lindy Hop | ÖZGE GÖLBAŞI |  | `1IvhrPcXrqE6aDlPkjt0q2GbyVPFzHRuk` |
 | Oryantal | DİLEK TURAN |  | `177XZ1ywkZqi26aPdzTshfQ2uzY1zgv-m` |
 | Promoter | DOĞUŞ ÜSTÜNER |  | `1U9_x46KivehVJ-1AMc8KjWBX5g2Zm8FP` |
+| Promoter | TANER OĞAN |  | `1X2Dw_qJS0JA66w08Y437s1tdcSORXmqO` |
 | Promoter | TUGAY YALÇIN |  | `1bOxsywiDPlMz6eE16W1ydb8KqtYgB_s6` |
 | Salsa | AHMET & EKATERINA | ☑️ | `1_Ndz8MJguE5KgtHpHT5RWSjW49WBpckp` |
 | Salsa | ALP YOMRALIOĞLU | ☑️ | `1vFJjFbTE47wUjK0XI3MYxoBIEKMkXAb1` |
@@ -88,6 +94,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **113** afiş, *
 | Salsa | EFE & AYŞENUR |  | `1ecXlEOSv6O3BAnUAuftRnr4B-EqeBfC7` |
 | Salsa | EMEK & BÜŞRA | ☑️ | `1ESWPzKTCuNTH4dYCj45uoXCWl77BDr3z` |
 | Salsa | ENGİN ORHAN |  | `1Nv0vVVv3gcG8VCPnCXISU4NRbCAfIBBE` |
+| Salsa | ERİM KEKLİKOĞLU |  | `1hptKvvlEUZURb2XszsPldHU-T-mkKARE` |
 | Salsa | GÖRKEM ÇİTİM |  | `1vdXfNIQQyXu_dv16B4F61Yy_i5MhKl86` |
 | Salsa | GÜLDEN MELEK | ☑️ | `1kvg-04Wj3XeTvow98SAjhjQAkVXw37UT` |
 | Salsa | HANDE & ERSİN | ☑️ | `1BHt6HyAAViWqD5kqHuQrC_XSa5613qSo` |
