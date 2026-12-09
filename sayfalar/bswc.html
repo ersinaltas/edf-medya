@@ -42,33 +42,66 @@
 #edf-bswc .ft{font-size:12px;font-weight:600;opacity:.6;margin-top:16px}
 @media(max-width:860px){#edf-bswc .bl{grid-template-columns:1fr 1fr}#edf-bswc .ad{grid-template-columns:1fr}}
 @media(max-width:620px){#edf-bswc .hero{grid-template-columns:1fr}#edf-bswc .logo{grid-row:1;width:150px}#edf-bswc .kk{width:100%;justify-content:center}#edf-bswc .son .kk{width:100%}}
+#edf-bswc .yr{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0 0;scroll-margin-top:90px}
+#edf-bswc .yk{border:1px solid var(--ln);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+#edf-bswc .yb{padding:20px 22px;color:#fff;background:var(--nv)}
+#edf-bswc .yk.pro .yb{background:linear-gradient(135deg,#121212,#3a2a0c);}
+#edf-bswc .yb small{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;padding:4px 9px;border-radius:4px;background:rgba(255,255,255,.14);margin-bottom:10px}
+#edf-bswc .yk.pro .yb small{background:var(--au);color:#121212}
+#edf-bswc .yb h3{margin:0;font-size:clamp(20px,2.4vw,26px);font-weight:900;line-height:1.1;text-transform:uppercase}
+#edf-bswc .yb p{margin:8px 0 0;font-size:14px;font-weight:600;opacity:.88}
+#edf-bswc .yi{padding:18px 22px 22px;display:flex;flex-direction:column;gap:14px;flex:1}
+#edf-bswc .yi ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+#edf-bswc .yi li{font-size:14px;font-weight:600;padding-left:22px;position:relative}
+#edf-bswc .yi li:before{content:"";position:absolute;left:2px;top:.45em;width:9px;height:9px;border-radius:50%;background:var(--au)}
+#edf-bswc .yk.ama .yi li:before{background:var(--rd)}
+#edf-bswc .yi li b{font-weight:800}
+#edf-bswc .yi .kk{margin-top:auto;align-self:flex-start}
+#edf-bswc .yk.ama .kk{background:var(--rd);color:#fff}
+#edf-bswc .yk.ama .kk:hover{box-shadow:0 8px 22px rgba(228,67,81,.35)}
+#edf-bswc .ort{margin:14px 0 0;font-size:13px;font-weight:600;opacity:.75}
+#edf-bswc .ort a{color:inherit;font-weight:800}
+#edf-bswc .hcta{display:inline-flex;align-items:center;gap:10px;background:var(--au);color:#121212;font:800 16px 'Montserrat',sans-serif;text-decoration:none;border-radius:40px;padding:15px 28px}
+#edf-bswc .hcta:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:860px){#edf-bswc .yr{grid-template-columns:1fr}}
+@media(max-width:620px){#edf-bswc .yi .kk,#edf-bswc .hcta{width:100%;justify-content:center;align-self:stretch}}
 </style>
 <section class="hero">
  <div>
-  <div class="rz"><span><i></i><span lang="en">Official Qualifier</span></span><span>🇹🇷 Türkiye</span><span>7 Şubat 2027 · Eskişehir</span></div>
-  <div class="bs-ust" lang="en">Turkey Qualifier · Eskişehir 2027</div>
+  <div class="rz"><span><i></i><span lang="en">Qualifier + Amateur Cup</span></span><span>🇹🇷 Türkiye</span><span>7 Şubat 2027 · Eskişehir</span></div>
+  <div class="bs-ust" lang="en">EDF 2027 · Eskişehir</div>
   <h1 lang="en">Bachata Social<span>World Cup</span></h1>
-  <p class="alt">Sosyal bachatanın dünya şampiyonası EDF 2027'de! Leader ve follower rollerinde birinci olanlar, Ekim 2027'de Cenevre'deki World Cup Finals'ta yarışma hakkı kazanıyor.</p>
-  <div class="cta">
-   <a class="kk" href="https://bachatasocialworldcup.com/qualifiers/turkey-qualifier-eskisehir-2027" target="_blank" rel="noopener">Kayıt Ol <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-   <small>Kayıt ve ödeme Bachata Social World Cup'ın resmi sitesinden yapılır.</small>
-  </div>
+  <p class="alt">Sosyal bachatanın dünya şampiyonası EDF 2027'de! Profesyoneller World Cup elemesinde Cenevre finali için, amatörler EDF Turkey Amateur Cup'ta kupa için yarışıyor.</p>
+  <div class="cta"><a class="hcta" href="#edf-bswc-yarismalar">Yarışmanı seç ↓</a><small>Kayıt ve ödeme Bachata Social World Cup'ın resmi sitesinden yapılır.</small></div>
  </div>
  <img class="logo" src="{{KOK}}gorsel/bswc-logo.webp" width="217" height="244" alt="Bachata Social World Cup logosu">
 </section>
 
-<div class="bl">
- <div><small>Tarih</small><b>7 Şubat 2027</b><em>Pazar · saat ve salon programda</em></div>
- <div><small>Yer</small><b>EDF 2027</b><em>Tasigo Hotel, Eskişehir</em></div>
- <div><small>Kontenjan</small><b lang="en">60 Leader · 60 Follower</b><em>Partner gerekmez</em></div>
- <div><small>Ödül</small><b>Finalde yarışma hakkı</b><em>Her rolde birinci → World Cup Finals 2027, Cenevre</em></div>
+<div class="yr" id="edf-bswc-yarismalar">
+ <article class="yk pro">
+  <div class="yb"><small>Profesyoneller</small><h3 lang="en">Turkey Qualifier</h3><p>World Cup öncesi Türkiye elemesi</p></div>
+  <div class="yi"><ul>
+   <li>Her rolde <b>birinci olan</b>, 8–11 Ekim 2027'de Cenevre'deki <b lang="en">World Cup Finals</b>'ta yarışma hakkı kazanır.</li>
+   <li><b lang="en">60 Leader · 60 Follower</b> kontenjan</li>
+   <li>Kayıt ücreti <b>₺1.200</b> (kişi başı)</li>
+  </ul><a class="kk" href="https://bachatasocialworldcup.com/qualifiers/turkey-qualifier-eskisehir-2027" target="_blank" rel="noopener">Qualifier'a Kayıt Ol <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+ </article>
+ <article class="yk ama">
+  <div class="yb"><small>Amatörler</small><h3 lang="en">EDF Turkey Amateur Cup</h3><p>Amatör dansçılar için bağımsız kupa</p></div>
+  <div class="yi"><ul>
+   <li>Amatörler kendi aralarında <b>kupa</b> için yarışır. World Cup elemesinin parçası değildir.</li>
+   <li><b lang="en">60 Leader · 60 Follower</b> kontenjan</li>
+   <li>Kayıt ücreti <b>₺1.200</b> (kişi başı)</li>
+  </ul><a class="kk" href="https://bachatasocialworldcup.com/qualifiers/edf-turkey-amateur-cup-2027" target="_blank" rel="noopener">Amateur Cup'a Kayıt Ol <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+ </article>
 </div>
+<p class="ort">İki yarışma da <b>7 Şubat 2027 Pazar</b> günü EDF 2027'de (Tasigo Hotel, Eskişehir). Saat ve salon programda açıklanacak. Katılım için <a href="/pages/biletler">EDF Full Pass</a> gerekir.</p>
 
 <h2>Nasıl işliyor?</h2>
 <div class="ad">
- <div><b>Kayıt ol</b><p>Leader ya da follower olarak tek başına kaydol. Partnerle gelmen gerekmiyor.</p></div>
+ <div><b>Kayıt ol</b><p>Seviyene uygun yarışmayı seç, leader ya da follower olarak tek başına kaydol. Partnerle gelmen gerekmiyor.</p></div>
  <div><b>Sosyal dans et</b><p>Partnerler rastgele belirlenir ve her şarkıda değişir. Müzik önceden açıklanmaz, DJ yarışma günü seçer.</p></div>
- <div><b>Finale kal</b><p>Her rolde birinci olan, 8–11 Ekim 2027'de Cenevre'deki World Cup Finals'ta dünya şampiyonluğu için yarışma hakkı kazanır.</p></div>
+ <div><b>Kazan</b><p>Leader'lar ve follower'lar ayrı sıralanır. Qualifier'da birinciler Cenevre finaline, Amateur Cup'ta kazananlar kupaya uzanır.</p></div>
 </div>
 
 <h2>Neye bakılıyor?</h2>
@@ -82,8 +115,8 @@
 </div>
 
 <div class="son">
- <div><b>Yerini ayırt</b><p>Her rolde 60 kişilik kontenjan var.</p></div>
- <a class="kk" href="https://bachatasocialworldcup.com/qualifiers/turkey-qualifier-eskisehir-2027" target="_blank" rel="noopener">Kayıt Ol <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+ <div><b>Yerini ayırt</b><p>Her yarışmada her rol için 60 kişilik kontenjan var.</p></div>
+ <div class="cta" style="margin:0"><a class="kk" href="https://bachatasocialworldcup.com/qualifiers/turkey-qualifier-eskisehir-2027" target="_blank" rel="noopener">Qualifier <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="kk" href="https://bachatasocialworldcup.com/qualifiers/edf-turkey-amateur-cup-2027" target="_blank" rel="noopener" style="background:var(--rd);color:#fff">Amateur Cup <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
 </div>
-<p class="ft">Turkey Qualifier, Eskişehir Dans Festivali (EDF) tarafından düzenlenir. Bachata Social World Cup adı ve logosu organizatörüne aittir. Sorular için <a href="mailto:info@edfturkey.com" style="color:inherit;font-weight:800">info@edfturkey.com</a>.</p>
+<p class="ft">Yarışmalar Eskişehir Dans Festivali (EDF) tarafından Bachata Social World Cup platformunda düzenlenir. Bachata Social World Cup adı ve logosu organizatörüne aittir. Sorular için <a href="mailto:info@edfturkey.com" style="color:inherit;font-weight:800">info@edfturkey.com</a>.</p>
 </div>
