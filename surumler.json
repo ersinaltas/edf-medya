@@ -1,5 +1,5 @@
 {
- "aktif": 26,
+ "aktif": 27,
  "surumler": [
   {
    "no": 1,
@@ -156,6 +156,12 @@
    "tarih": "2026-12-09 12:07",
    "commit": "27a57b131a7ff52a55b9f868e38d59824944351d",
    "mesaj": "BSWC: Qualifier (pro) + EDF Turkey Amateur Cup (amatör) iki yarışma"
+  },
+  {
+   "no": 27,
+   "tarih": "2026-12-09 12:12",
+   "commit": "e85e679a3b7c3d29ca2d51da3a8cd75ea0ccd324",
+   "mesaj": "BSWC: Full Pass zorunluluğu öne çıkarıldı"
   }
  ]
 }

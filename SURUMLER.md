@@ -4,7 +4,8 @@ En yeni üstte. **Aktif** sürüm sitede görünen. Geri dönmek için: `sh tool
 
 | No | Tarih | Commit | Açıklama |
 |---|---|---|---|
-| **v26 (aktif)** | 2026-12-09 12:07 | `27a57b1` | BSWC: Qualifier (pro) + EDF Turkey Amateur Cup (amatör) iki yarışma |
+| **v27 (aktif)** | 2026-12-09 12:12 | `e85e679` | BSWC: Full Pass zorunluluğu öne çıkarıldı |
+| v26 | 2026-12-09 12:07 | `27a57b1` | BSWC: Qualifier (pro) + EDF Turkey Amateur Cup (amatör) iki yarışma |
 | v25 | 2026-12-08 03:02 | `060c047` | Güncelle: 7 yeni artist |
 | v24 | 2026-12-04 12:12 | `23f63ba` | BSWC: tarih 7 Şubat 2027 Pazar |
 | v23 | 2026-12-02 14:24 | `06174a9` | BSWC: ödül = finalde yarışma hakkı (bilet değil) |
