@@ -1,5 +1,5 @@
 {
- "aktif": 27,
+ "aktif": 28,
  "surumler": [
   {
    "no": 1,
@@ -162,6 +162,12 @@
    "tarih": "2026-12-09 12:12",
    "commit": "e85e679a3b7c3d29ca2d51da3a8cd75ea0ccd324",
    "mesaj": "BSWC: Full Pass zorunluluğu öne çıkarıldı"
+  },
+  {
+   "no": 28,
+   "tarih": "2026-12-14 00:59",
+   "commit": "3a013e1753bf1b799f3fe734c23b3eb267670d60",
+   "mesaj": "Oyunlar sayfası: EDF Festival Macerası (gömülü)"
   }
  ]
 }
