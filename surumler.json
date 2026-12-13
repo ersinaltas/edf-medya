@@ -1,5 +1,5 @@
 {
- "aktif": 28,
+ "aktif": 29,
  "surumler": [
   {
    "no": 1,
@@ -168,6 +168,12 @@
    "tarih": "2026-12-14 00:59",
    "commit": "3a013e1753bf1b799f3fe734c23b3eb267670d60",
    "mesaj": "Oyunlar sayfası: EDF Festival Macerası (gömülü)"
+  },
+  {
+   "no": 29,
+   "tarih": "2026-12-14 01:00",
+   "commit": "47b263381ade05002e868f2833e529ea72b43e04",
+   "mesaj": "Oyunlar: oyunun adı EDF World"
   }
  ]
 }
