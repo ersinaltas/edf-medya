@@ -4,7 +4,8 @@ En yeni üstte. **Aktif** sürüm sitede görünen. Geri dönmek için: `sh tool
 
 | No | Tarih | Commit | Açıklama |
 |---|---|---|---|
-| **v29 (aktif)** | 2026-12-14 01:00 | `47b2633` | Oyunlar: oyunun adı EDF World |
+| **v30 (aktif)** | 2026-12-15 02:39 | `f432a96` | Güncelle: 13 yeni artist, Tango branşı |
+| v29 | 2026-12-14 01:00 | `47b2633` | Oyunlar: oyunun adı EDF World |
 | v28 | 2026-12-14 00:59 | `3a013e1` | Oyunlar sayfası: EDF Festival Macerası (gömülü) |
 | v27 | 2026-12-09 12:12 | `e85e679` | BSWC: Full Pass zorunluluğu öne çıkarıldı |
 | v26 | 2026-12-09 12:07 | `27a57b1` | BSWC: Qualifier (pro) + EDF Turkey Amateur Cup (amatör) iki yarışma |
