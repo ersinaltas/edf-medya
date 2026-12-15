@@ -1,6 +1,6 @@
 # EDF 2027 Artist Listesi
 
-Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **133** afiş, **33** öne çıkan.
+Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **134** afiş, **33** öne çıkan.
 
 | Branş | Artist | Öne çıkan | Drive ID |
 |---|---|---|---|
@@ -39,6 +39,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **133** afiş, *
 | Bachata | STEPHANIE LUCERO | ☑️ | `1pjYlEjTUwgK9pBOCkB2iLlgX2o1-i3Xt` |
 | Bachata | TONIO KAN | ☑️ | `13-ZI7NpisI2Lwu61lmg8oKDbSgf6WGv7` |
 | Bachata | UTKU & GÖZDE |  | `1t4QI2lqILBRAxdEkOXSbAsBHT5b5rBTY` |
+| DJ | DJ ALP |  | `1TQuIdCrRkLtdRb2fSomKC6G39TAjoXcK` |
 | DJ | DJ ANIL |  | `1x7jOITufszyfxfLOdqp0WuY2Fp08dtGY` |
 | DJ | DJ ARZU |  | `1sX-XS9Jf_4iuFDHPqPZoygBldBXGH5g4` |
 | DJ | DJ ATA TÜRKAY |  | `1WtwtaMjfRU0GRQs1G_2P1l3BTTqOR7yy` |
