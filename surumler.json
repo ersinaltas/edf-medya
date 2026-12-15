@@ -1,5 +1,5 @@
 {
- "aktif": 30,
+ "aktif": 31,
  "surumler": [
   {
    "no": 1,
@@ -180,6 +180,12 @@
    "tarih": "2026-12-15 02:39",
    "commit": "f432a96d159f5f7a9e0ec4883a80831a3428aafd",
    "mesaj": "Güncelle: 13 yeni artist, Tango branşı"
+  },
+  {
+   "no": 31,
+   "tarih": "2026-12-15 13:34",
+   "commit": "012e2f75c0201543e836c7c43b4afca02f8f2e4d",
+   "mesaj": "Güncelle: DJ Alp"
   }
  ]
 }
