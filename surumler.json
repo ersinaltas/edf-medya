@@ -1,5 +1,5 @@
 {
- "aktif": 31,
+ "aktif": 32,
  "surumler": [
   {
    "no": 1,
@@ -186,6 +186,12 @@
    "tarih": "2026-12-15 13:34",
    "commit": "012e2f75c0201543e836c7c43b4afca02f8f2e4d",
    "mesaj": "Güncelle: DJ Alp"
+  },
+  {
+   "no": 32,
+   "tarih": "2026-12-17 02:38",
+   "commit": "7d42c69d727804e91891700a231f4bdf4715e7a7",
+   "mesaj": "Güncelle: 16 yeni artist, Tango yenilendi, Kizomba genişledi"
   }
  ]
 }
