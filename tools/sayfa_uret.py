@@ -15,6 +15,13 @@ BR = {'Salsa': ('SALSA', '#E44351', '#fff'), 'Bachata': ('BACHATA', '#29649D', '
 SIRA = list(BR)
 def slug(b): return re.sub(r'[^a-z0-9]+', '-', b.lower()).strip('-') or 'x'
 A = [dict(id=a['id'], n=a['ad'], b=a['brans'], f=a['one_cikan'], d=a.get('depo', 1)) for a in json.load(open(os.path.join(ROOT, 'artistler.json')))]
+# Aynı isim Drive'da iki kez varsa (yeniden yükleyip eskisini silmeyi unutunca) sitede bir kez göster: en yeni depodaki / en sondaki
+_tek = {}
+for _a in A:
+    if _a['n'] not in _tek or _a['d'] >= _tek[_a['n']]['d']: _tek[_a['n']] = _a
+CIFT = sorted({_a['n'] for _a in A if _tek[_a['n']] is not _a})
+A = [_a for _a in A if _tek[_a['n']] is _a]
+if CIFT: print('UYARI: Drive\'da iki kez olan isimler (eskisi sitede gizlendi):', ', '.join(CIFT))
 # Medya depoları: 1 = bu repo (sayfayla aynı sürüm), diğerleri kendi sabit commit'inden
 DEP = json.load(open(os.path.join(ROOT, 'depolar.json')))['depolar']
 def mbase(d):
