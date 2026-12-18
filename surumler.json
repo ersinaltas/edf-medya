@@ -1,5 +1,5 @@
 {
- "aktif": 34,
+ "aktif": 35,
  "surumler": [
   {
    "no": 1,
@@ -204,6 +204,12 @@
    "tarih": "2026-12-19 01:17",
    "commit": "3a022207871c9a548c6b317643a478a0852ca119",
    "mesaj": "Güncelle: TDJ Güner Yavuzdoğan adı, Sincap tekilleşti"
+  },
+  {
+   "no": 35,
+   "tarih": "2026-12-19 01:48",
+   "commit": "a1c53512234c3dbf70d793084f4c92d6212500ad",
+   "mesaj": "Güncelle: 3 yeni artist"
   }
  ]
 }
