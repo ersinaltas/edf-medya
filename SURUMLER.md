@@ -4,7 +4,8 @@ En yeni üstte. **Aktif** sürüm sitede görünen. Geri dönmek için: `sh tool
 
 | No | Tarih | Commit | Açıklama |
 |---|---|---|---|
-| **v35 (aktif)** | 2026-12-19 01:48 | `a1c5351` | Güncelle: 3 yeni artist |
+| **v36 (aktif)** | 2026-12-19 01:52 | `397323c` | Güncelle: Ebru Sungar afişi yenilendi |
+| v35 | 2026-12-19 01:48 | `a1c5351` | Güncelle: 3 yeni artist |
 | v34 | 2026-12-19 01:17 | `3a02220` | Güncelle: TDJ Güner Yavuzdoğan adı, Sincap tekilleşti |
 | v33 | 2026-12-19 01:07 | `45ab704` | Güncelle: 7 yeni artist; Vendor klasörü sitede yok |
 | v32 | 2026-12-17 02:38 | `7d42c69` | Güncelle: 16 yeni artist, Tango yenilendi, Kizomba genişledi |

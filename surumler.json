@@ -1,5 +1,5 @@
 {
- "aktif": 35,
+ "aktif": 36,
  "surumler": [
   {
    "no": 1,
@@ -210,6 +210,12 @@
    "tarih": "2026-12-19 01:48",
    "commit": "a1c53512234c3dbf70d793084f4c92d6212500ad",
    "mesaj": "Güncelle: 3 yeni artist"
+  },
+  {
+   "no": 36,
+   "tarih": "2026-12-19 01:52",
+   "commit": "397323c27494d4cded7a2a2b7b3c21539ed23ff5",
+   "mesaj": "Güncelle: Ebru Sungar afişi yenilendi"
   }
  ]
 }
