@@ -1,6 +1,6 @@
 # EDF 2027 Artist Listesi
 
-Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **155** afiş, **33** öne çıkan.
+Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **158** afiş, **33** öne çıkan.
 
 | Branş | Artist | Öne çıkan | Drive ID |
 |---|---|---|---|
@@ -13,6 +13,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **155** afiş, *
 | Bachata | BESTE ERDAŞ |  | `1trRUyyOfBGkheOwk_4y7Nxdi-2-kXHbj` |
 | Bachata | BURAK & BEGÜM | ☑️ | `1iOniWJ0iWP525zmkndbEadmeuURi5XWw` |
 | Bachata | BUSE DUYAR |  | `1oRkW5vgseG21Oy22HYaTKKs8BOhroHpR` |
+| Bachata | DUYGU & HALİL |  | `1GrJ2L7OdnvhssXTsc7YncGcw6C7ztfMm` |
 | Bachata | ELİF & ERKAN |  | `1kAC8WPUey5GbVCb0ryhHqthl6KMMt3R8` |
 | Bachata | EMRE GÜLER |  | `1hDLd9HzPDyXGtvltBVF279EoquMFtYif` |
 | Bachata | ENES BATUHAN AY |  | `1q73gl-XqtklYGjEcLn2TAaXtXWCF-l1P` |
@@ -32,6 +33,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **155** afiş, *
 | Bachata | MERT ERKUL |  | `1oKURx81hReH6Y0a1XHfkMGIN-31J5zSj` |
 | Bachata | MERT GENÇOĞUZ | ☑️ | `1YzbyBSslTXXV99ZiIo-qhmMQthouBPcX` |
 | Bachata | MERTCAN & BÜŞRA | ☑️ | `1XDE7LdUAu1Stmcv4xx3T9_wpwWa63ZbM` |
+| Bachata | MİNE & SERKAN |  | `1rDPnvfq9i6tbysTokWuON5HRHRa2q612` |
 | Bachata | MURATHAN ÇELİK |  | `1NvTfl0uUyxkj42a9eivjmz9o_1gCgr-p` |
 | Bachata | ONURCAN & YAĞMUR | ☑️ | `1xoi7sQtW0syamnaDofV0nEgR1Y8gdlcQ` |
 | Bachata | OZAN & DİLAN |  | `11vk-u7P44t_R5fKMbc1f33iYPb2jWTce` |
@@ -64,6 +66,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **155** afiş, *
 | Hip Hop | BİSER MUTLU | ☑️ | `1t7SAUewXRL_XWq4iisSKwwYex9WjlAXg` |
 | Hip Hop | CEM ULUĞTÜRKKAN |  | `1Zu2ydq0GH-DiCxQRmT7z49bIc6ZYO7We` |
 | Hip Hop | DESEN SARAÇOĞLU |  | `1-O_E5BXzRVOMXY5fLF89XR5_u6-HA4C_` |
+| Hip Hop | FLOW BABAANNE SHOW |  | `1vshwThIaNXlSj7y54ZtlyvVNAVkXxNN-` |
 | Hip Hop | FURKAN COŞKUN (SİNCAP) |  | `1O0TKhXsWH_p6-U0FjnB2Xnk9mNGlpLkf` |
 | Hip Hop | GİZEM NUR ÖZMEN |  | `1PmXy1gbFbYFoHMsCqen-1IwaWgkemv3J` |
 | Hip Hop | GUMPOP | ☑️ | `170cFZ-JvH1VKdbrWtv0D1qjIT2LBM1Cg` |
