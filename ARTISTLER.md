@@ -1,6 +1,6 @@
 # EDF 2027 Artist Listesi
 
-Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **149** afiş, **33** öne çıkan.
+Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **156** afiş, **33** öne çıkan.
 
 | Branş | Artist | Öne çıkan | Drive ID |
 |---|---|---|---|
@@ -27,6 +27,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **149** afiş, *
 | Bachata | KEREM & SUDE | ☑️ | `19O1-9XiKyfnQt1UBeYkohasP3T0IDSep` |
 | Bachata | KUTSAL ZEREN |  | `1VBiIFx8vPoiIofQ_fHPDW5B2J-sqjSDT` |
 | Bachata | MELİSA BAŞTÜRK |  | `1mpGdaaS2RzOW0UC2yVrLl_fnr0Q4UIRT` |
+| Bachata | MERT ASRAV |  | `1xWKXV5iYcmiVzs08L9oSA6Qsk8syvIFF` |
 | Bachata | MERT CAN & ECEMSU |  | `1_Shv7t0tYT09GYZlyCpmju-muFtyk5hJ` |
 | Bachata | MERT ERKUL |  | `1oKURx81hReH6Y0a1XHfkMGIN-31J5zSj` |
 | Bachata | MERT GENÇOĞUZ | ☑️ | `1YzbyBSslTXXV99ZiIo-qhmMQthouBPcX` |
@@ -52,6 +53,8 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **149** afiş, *
 | DJ | DJ POETA |  | `1dTsQzGgdCd4wdBp1kGcYNGt3H7e8fpeb` |
 | DJ | DJ THE ESER |  | `1B5dIOtFZc66T9WySsX1wqQro3EqEF9w_` |
 | DJ | DJ TOPRAK |  | `1wVkwd7F7i0jvUbIFITorrN9gOi9tbDEO` |
+| DJ | TDF GÜNER YAVUZDOĞAN |  | `1mEz62odk-QAYavO06agytnXm0Paeek68` |
+| DJ | TDJ EMRAH UÇAR |  | `1YHio_ThNT_nD3TLb4kVdBsiBEJv2YEma` |
 | DJ | TDJ SERHAT URAŞ |  | `1uEbOCvOgKNjGi_bp9KdwsjZZN1200gdh` |
 | Heels | ABRAHEELS |  | `1ZQSjbzt0M3_LAzSnuC1DVY4PVcXSJYMv` |
 | Heels | EKİNSU ÖZCAN | ☑️ | `1p03X_LC4AfySee-nOq5IAzjvmTqQlW3R` |
@@ -65,6 +68,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **149** afiş, *
 | Hip Hop | FURKAN COŞKUN (SİNCAP) |  | `1O0TKhXsWH_p6-U0FjnB2Xnk9mNGlpLkf` |
 | Hip Hop | GİZEM NUR ÖZMEN |  | `1PmXy1gbFbYFoHMsCqen-1IwaWgkemv3J` |
 | Hip Hop | GUMPOP | ☑️ | `170cFZ-JvH1VKdbrWtv0D1qjIT2LBM1Cg` |
+| Hip Hop | HAKAN KILIÇ |  | `1L2b1FSwF1nG8WCPdgNM5WYpU9TGULl37` |
 | Hip Hop | HAYAT |  | `1hVOasrlp4gkBZ-GEURuAA2tv88s2N26J` |
 | Hip Hop | İLAYDA ŞAHİNLİ |  | `1TUZJbD5CUWcRNDLsY3NqPse3U-FEiqhp` |
 | Hip Hop | KAAN YILDIZ |  | `1-YwG51VHI2BgWzbB3ioR1q62lPcQpd_f` |
@@ -104,6 +108,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **149** afiş, *
 | Promoter | TUGAY YALÇIN |  | `1bOxsywiDPlMz6eE16W1ydb8KqtYgB_s6` |
 | Salsa | AHMET & EKATERINA | ☑️ | `1_Ndz8MJguE5KgtHpHT5RWSjW49WBpckp` |
 | Salsa | ALP YOMRALIOĞLU | ☑️ | `1vFJjFbTE47wUjK0XI3MYxoBIEKMkXAb1` |
+| Salsa | ANIL & GİZEM |  | `1IF1wqy0gltBd5tzUGDx6D-6oXmYKf-KC` |
 | Salsa | ARDA KAŞ | ☑️ | `1oWN2_GSvyr9w2mGjaeJMYUvrP5yXAsXK` |
 | Salsa | BAHADIR SEVGİN |  | `1NhtxrieDBR5sS1FoRjn8ggpf88Id4lVF` |
 | Salsa | BARTUĞ & DİLEK |  | `1wwlilLNyOdiT9pwS1Hpvb92ZO86EfzUl` |
@@ -117,6 +122,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **149** afiş, *
 | Salsa | EFE & AYŞENUR |  | `1ecXlEOSv6O3BAnUAuftRnr4B-EqeBfC7` |
 | Salsa | EMEK & BÜŞRA | ☑️ | `1ESWPzKTCuNTH4dYCj45uoXCWl77BDr3z` |
 | Salsa | ENGİN ORHAN |  | `1Nv0vVVv3gcG8VCPnCXISU4NRbCAfIBBE` |
+| Salsa | ERDİK ŞADILLIOĞLU |  | `14w1GxCSNKXNCc8dwDKwMN5xkZTPpt9qg` |
 | Salsa | ERİM KEKLİKOĞLU |  | `1hptKvvlEUZURb2XszsPldHU-T-mkKARE` |
 | Salsa | GÖRKEM ÇİTİM |  | `1vdXfNIQQyXu_dv16B4F61Yy_i5MhKl86` |
 | Salsa | GÜLDEN MELEK | ☑️ | `1kvg-04Wj3XeTvow98SAjhjQAkVXw37UT` |
@@ -136,8 +142,9 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **149** afiş, *
 | Salsa | TUĞBA ÜTE |  | `1qtvGTSLnQ5gIS_d31pipcJdKnv85LXIJ` |
 | Salsa | TUĞÇE & CENK |  | `1mQTn45cNebEMmdSJhZQAytBsXZHRSOSD` |
 | Salsa | UFUK TAZE |  | `1BtaunTw-taJjYxB8BGOxAFMZ7fqeMedj` |
+| Tango | EBRU SUNGAR |  | `1tuHagqz3NoCTPo6lZcNnSUPf3Iy4Gm0m` |
 | Tango | SELÇUK & YULIA |  | `1X7nsZTObKhJKtTldsOCBdLurjn246Yrs` |
-| Tango | YALÇIN BADEM |  | `1PwtY_b7obKl3pt6ZEYF6PI1he7TC2MNx` |
+| Tango | YALÇIN & ÖYKÜM |  | `1PwtY_b7obKl3pt6ZEYF6PI1he7TC2MNx` |
 | Zumba | CANER MASAK |  | `1N2SYCwdi64gDBvlHfp6YUBChd8sMwIjr` |
 | Zumba | CEM EREN SEVİNÇER |  | `11Vyt67ZJWg3Rj4vLbPYLJo9uvBOnxuv4` |
 | Zumba | ÇETİN KAHVECİ |  | `1f4RuJYpJGI6BvAEM6TY0M0c_kNLjzasN` |

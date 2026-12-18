@@ -15,6 +15,11 @@ for m in MEDYA.values(): os.makedirs(m, exist_ok=True)
 os.makedirs(TMP, exist_ok=True)
 eski = {a['id']: a for a in json.load(open(MAN))} if os.path.exists(MAN) else {}
 files = tara(KOK)
+# Sitede gösterilmeyecek klasörler (ör. Vendor): hiç indirilmez, manifeste girmez
+HARIC = {'vendor', 'vendors', 'vendorlar'}
+_dis = [f for f in files if f['klasor'] and f['klasor'][0].strip().lower() in HARIC]
+files = [f for f in files if f not in _dis]
+if _dis: print('Sitede gösterilmeyen (Vendor):', ', '.join(f['dosya'] for f in _dis), file=sys.stderr)
 with cf.ThreadPoolExecutor(10) as ex:
     for f, b in zip(files, ex.map(lambda f: boyut(f['id']), files)): f['boyut'] = b
 yeni = {}
