@@ -4,7 +4,8 @@ En yeni üstte. **Aktif** sürüm sitede görünen. Geri dönmek için: `sh tool
 
 | No | Tarih | Commit | Açıklama |
 |---|---|---|---|
-| **v33 (aktif)** | 2026-12-19 01:07 | `45ab704` | Güncelle: 7 yeni artist; Vendor klasörü sitede yok |
+| **v34 (aktif)** | 2026-12-19 01:17 | `3a02220` | Güncelle: TDJ Güner Yavuzdoğan adı, Sincap tekilleşti |
+| v33 | 2026-12-19 01:07 | `45ab704` | Güncelle: 7 yeni artist; Vendor klasörü sitede yok |
 | v32 | 2026-12-17 02:38 | `7d42c69` | Güncelle: 16 yeni artist, Tango yenilendi, Kizomba genişledi |
 | v31 | 2026-12-15 13:34 | `012e2f7` | Güncelle: DJ Alp |
 | v30 | 2026-12-15 02:39 | `f432a96` | Güncelle: 13 yeni artist, Tango branşı |
