@@ -1,5 +1,5 @@
 {
- "aktif": 32,
+ "aktif": 33,
  "surumler": [
   {
    "no": 1,
@@ -192,6 +192,12 @@
    "tarih": "2026-12-17 02:38",
    "commit": "7d42c69d727804e91891700a231f4bdf4715e7a7",
    "mesaj": "Güncelle: 16 yeni artist, Tango yenilendi, Kizomba genişledi"
+  },
+  {
+   "no": 33,
+   "tarih": "2026-12-19 01:07",
+   "commit": "45ab7044a5ad6614969490bf733924748926de4b",
+   "mesaj": "Güncelle: 7 yeni artist; Vendor klasörü sitede yok"
   }
  ]
 }
