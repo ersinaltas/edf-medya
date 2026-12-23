@@ -4,7 +4,8 @@ En yeni üstte. **Aktif** sürüm sitede görünen. Geri dönmek için: `sh tool
 
 | No | Tarih | Commit | Açıklama |
 |---|---|---|---|
-| **v38 (aktif)** | 2026-12-23 15:53 | `c39ab2d` | Güncelle: 5 yeni artist |
+| **v39 (aktif)** | 2026-12-23 18:29 | `60f4858` | Güncelle: Alperen Hacıismailoğlu afişi düzeltildi |
+| v38 | 2026-12-23 15:53 | `c39ab2d` | Güncelle: 5 yeni artist |
 | v37 | 2026-12-23 15:38 | `7fe83ec` | Güncelle: Oğulcan Kalaycı eklendi, Mert Asrav çıktı |
 | v36 | 2026-12-19 01:52 | `397323c` | Güncelle: Ebru Sungar afişi yenilendi |
 | v35 | 2026-12-19 01:48 | `a1c5351` | Güncelle: 3 yeni artist |
