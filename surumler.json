@@ -1,5 +1,5 @@
 {
- "aktif": 37,
+ "aktif": 38,
  "surumler": [
   {
    "no": 1,
@@ -222,6 +222,12 @@
    "tarih": "2026-12-23 15:38",
    "commit": "7fe83ec7cc52334d0e4b7d2b2bf8674a9140e815",
    "mesaj": "Güncelle: Oğulcan Kalaycı eklendi, Mert Asrav çıktı"
+  },
+  {
+   "no": 38,
+   "tarih": "2026-12-23 15:53",
+   "commit": "c39ab2d657b07a405cedaf83c267450d30674ec2",
+   "mesaj": "Güncelle: 5 yeni artist"
   }
  ]
 }
