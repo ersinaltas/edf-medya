@@ -99,7 +99,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **163** afiş, *
 | Kizomba | SİNAN ÖZÇELİL |  | `1Osej2alBFyCMtqaCQQw1H-GrBhlW6IrL` |
 | Kizomba | XENIA |  | `1G1YOp-hFEyxSnrl_zFF6XzOezi2j89Sl` |
 | Kizomba | YARE |  | `1R7MXxa-EGMm164VzrGdX_yXFeHFaocR6` |
-| Lindy Hop | ALPEREN HACIİSMAİLOĞLU |  | `1bUHhmMxpa-kSgctbL-3tvEOt4kp6JoKs` |
+| Lindy Hop | ALPEREN HACİİSMAİLOĞLU |  | `1CpLISbIHiFHjZvbKfG9avoea6eI6TrUa` |
 | Lindy Hop | BURCU BALABAN |  | `1DjIanOvwCFPjvOt-q_EByFNMJrFz32Zm` |
 | Lindy Hop | DUYGU SOYLAN KAYA |  | `1eksQj6lKzk_h3HkpCVEt04zEreasIY4s` |
 | Lindy Hop | NURBANU & MALİK |  | `1Nwt9Fv4vPxIxlHxZV657Jkwg2o9PDN7d` |
