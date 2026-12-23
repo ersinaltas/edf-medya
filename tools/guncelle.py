@@ -24,7 +24,7 @@ with cf.ThreadPoolExecutor(10) as ex:
     for f, b in zip(files, ex.map(lambda f: boyut(f['id']), files)): f['boyut'] = b
 yeni = {}
 for f in files:
-    ad = re.sub(r'\.mp4$', '', f['dosya'], flags=re.I)
+    ad = re.sub(r'\s*\.\s*mp4$', '', f['dosya'], flags=re.I)
     one = '\u2611' in ad  # ☑️ = sitede öne çıkan (✅ = Instagram'da paylaşıldı, sitede anlamı yok)
     ad = re.sub(r'[\u2611\u2705\ufe0f]', '', ad).strip()
     ad = re.sub(r'\s*-\s*\d+$', '', ad)

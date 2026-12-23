@@ -28,7 +28,6 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **158** afiş, *
 | Bachata | KEREM & SUDE | ☑️ | `19O1-9XiKyfnQt1UBeYkohasP3T0IDSep` |
 | Bachata | KUTSAL ZEREN |  | `1VBiIFx8vPoiIofQ_fHPDW5B2J-sqjSDT` |
 | Bachata | MELİSA BAŞTÜRK |  | `1mpGdaaS2RzOW0UC2yVrLl_fnr0Q4UIRT` |
-| Bachata | MERT ASRAV |  | `1xWKXV5iYcmiVzs08L9oSA6Qsk8syvIFF` |
 | Bachata | MERT CAN & ECEMSU |  | `1_Shv7t0tYT09GYZlyCpmju-muFtyk5hJ` |
 | Bachata | MERT ERKUL |  | `1oKURx81hReH6Y0a1XHfkMGIN-31J5zSj` |
 | Bachata | MERT GENÇOĞUZ | ☑️ | `1YzbyBSslTXXV99ZiIo-qhmMQthouBPcX` |
@@ -135,6 +134,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **158** afiş, *
 | Salsa | MELİSA SAHRA KATILMIŞ |  | `1cyGAjOLpAVZMcawjkZvoXt3AfMiHPNcR` |
 | Salsa | MERT MERTKAN |  | `1bRwThZDMHi1h-F7AlEI2CD9bFq7upkly` |
 | Salsa | NINA & ZERJON | ☑️ | `1whMRqQ0wkvgfIJQ3ckJbXWvCHp3KriMF` |
+| Salsa | OĞULCAN KALAYCI |  | `1w_zt-Hf8RXyKz7-Fr9oZtZyD1dVy_JPM` |
 | Salsa | RADU MANOLE | ☑️ | `1peoNhee-hZFqKBbqr6eu049P6oUvRezi` |
 | Salsa | RAŞİT BEYLER | ☑️ | `1H61vqdB-9w1v4GQ8zIG-BUUhEb3RYUDH` |
 | Salsa | SAMET & DİLARA |  | `1dzcK1QjJg2D3OrhnbKBbyCEJP1f1Ijvw` |
