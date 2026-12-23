@@ -1,5 +1,5 @@
 {
- "aktif": 36,
+ "aktif": 37,
  "surumler": [
   {
    "no": 1,
@@ -216,6 +216,12 @@
    "tarih": "2026-12-19 01:52",
    "commit": "397323c27494d4cded7a2a2b7b3c21539ed23ff5",
    "mesaj": "Güncelle: Ebru Sungar afişi yenilendi"
+  },
+  {
+   "no": 37,
+   "tarih": "2026-12-23 15:38",
+   "commit": "7fe83ec7cc52334d0e4b7d2b2bf8674a9140e815",
+   "mesaj": "Güncelle: Oğulcan Kalaycı eklendi, Mert Asrav çıktı"
   }
  ]
 }
