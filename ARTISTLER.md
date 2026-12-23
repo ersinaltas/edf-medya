@@ -1,6 +1,6 @@
 # EDF 2027 Artist Listesi
 
-Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **158** afiş, **33** öne çıkan.
+Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **163** afiş, **33** öne çıkan.
 
 | Branş | Artist | Öne çıkan | Drive ID |
 |---|---|---|---|
@@ -99,6 +99,8 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **158** afiş, *
 | Kizomba | SİNAN ÖZÇELİL |  | `1Osej2alBFyCMtqaCQQw1H-GrBhlW6IrL` |
 | Kizomba | XENIA |  | `1G1YOp-hFEyxSnrl_zFF6XzOezi2j89Sl` |
 | Kizomba | YARE |  | `1R7MXxa-EGMm164VzrGdX_yXFeHFaocR6` |
+| Lindy Hop | ALPEREN HACIİSMAİLOĞLU |  | `1bUHhmMxpa-kSgctbL-3tvEOt4kp6JoKs` |
+| Lindy Hop | BURCU BALABAN |  | `1DjIanOvwCFPjvOt-q_EByFNMJrFz32Zm` |
 | Lindy Hop | DUYGU SOYLAN KAYA |  | `1eksQj6lKzk_h3HkpCVEt04zEreasIY4s` |
 | Lindy Hop | NURBANU & MALİK |  | `1Nwt9Fv4vPxIxlHxZV657Jkwg2o9PDN7d` |
 | Lindy Hop | ONUR KAYA |  | `1O8GXBSlY13nPMIUOdOKYbh7OjUmlCV3d` |
@@ -114,6 +116,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **158** afiş, *
 | Salsa | BAHADIR SEVGİN |  | `1NhtxrieDBR5sS1FoRjn8ggpf88Id4lVF` |
 | Salsa | BARTUĞ & DİLEK |  | `1wwlilLNyOdiT9pwS1Hpvb92ZO86EfzUl` |
 | Salsa | BATUHAN AYHAN |  | `1PqZlE1fYXT_t_bSNScHmklkSTr1GKORV` |
+| Salsa | BERKAY OMAY |  | `1s8Sqg6MU18oIkj5r_CV3mLWYd0gclgIK` |
 | Salsa | BÜŞRA YAŞLI |  | `1a7DuFI0kUvlUc0xHITJaahTSv-sKVgPF` |
 | Salsa | CAMILLE & KAREN | ☑️ | `1urDHArhesOgdFF2LBXGC8ZAusd6IW5dl` |
 | Salsa | CAN & BETÜL | ☑️ | `15lkt8Zg6-C1n1_BAoIYEphdUDD_G4kUJ` |
@@ -121,6 +124,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **158** afiş, *
 | Salsa | CUBAN MAMBO | ☑️ | `1wEZhn_LswukuMVMaZlBPL757b5H5UZos` |
 | Salsa | DİLAY & KORAY |  | `1PJ8yDsThS7V5fjopmA3vxP1ZuxOzpWze` |
 | Salsa | EFE & AYŞENUR |  | `1ecXlEOSv6O3BAnUAuftRnr4B-EqeBfC7` |
+| Salsa | ELİF ARIBAKAN |  | `12y-bu3qeN4uCeADLoWPqy4SiOelibcri` |
 | Salsa | EMEK & BÜŞRA | ☑️ | `1ESWPzKTCuNTH4dYCj45uoXCWl77BDr3z` |
 | Salsa | ENGİN ORHAN |  | `1Nv0vVVv3gcG8VCPnCXISU4NRbCAfIBBE` |
 | Salsa | ERDİK ŞADILLIOĞLU |  | `14w1GxCSNKXNCc8dwDKwMN5xkZTPpt9qg` |
@@ -139,6 +143,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **158** afiş, *
 | Salsa | RAŞİT BEYLER | ☑️ | `1H61vqdB-9w1v4GQ8zIG-BUUhEb3RYUDH` |
 | Salsa | SAMET & DİLARA |  | `1dzcK1QjJg2D3OrhnbKBbyCEJP1f1Ijvw` |
 | Salsa | SEZGİN ÖZASLAN |  | `1Qqi4VrseMxf3mJvqwlij7IKpGkGiirfZ` |
+| Salsa | SIEMPRE JUNTAS |  | `1ukKozL1bfXbj0T0YryezptARFEisjIvt` |
 | Salsa | TİMUÇİN ÇAKIROĞLU |  | `1LfJjpwZl1sF-TY_RlV3jQEBO4PBTFrXH` |
 | Salsa | TOLGA & BERFİN | ☑️ | `1k-FutZvx9yAjEYuQODRuCGWyasyQs4jF` |
 | Salsa | TUĞBA ÜTE |  | `1qtvGTSLnQ5gIS_d31pipcJdKnv85LXIJ` |
