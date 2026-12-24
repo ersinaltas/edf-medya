@@ -1,6 +1,6 @@
 # EDF 2027 Artist Listesi
 
-Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **165** afiş, **32** öne çıkan.
+Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **166** afiş, **32** öne çıkan.
 
 | Branş | Artist | Öne çıkan | Drive ID |
 |---|---|---|---|
@@ -51,6 +51,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **165** afiş, *
 | DJ | DJ KAYA |  | `19spoSzfSTG8uDslZJ2KOv1S-gbtECr3f` |
 | DJ | DJ MERT YILDIRIM |  | `12jU7Tf7Sgl4npoSZa9g5DWKPj2rttPZH` |
 | DJ | DJ MURAT ÇOLAKEL |  | `14aefmfXNGNakWmyfPvrLXBEevlMQjuOJ` |
+| DJ | DJ ONBEAT |  | `1uLs-XsP8TX6rqdqGAJtLgJl7VJm_WnsE` |
 | DJ | DJ P |  | `1MwSuJhZq9NYT_ciZp582_AmvITrZ1rRJ` |
 | DJ | DJ POETA |  | `1dTsQzGgdCd4wdBp1kGcYNGt3H7e8fpeb` |
 | DJ | DJ THE ESER |  | `1B5dIOtFZc66T9WySsX1wqQro3EqEF9w_` |
