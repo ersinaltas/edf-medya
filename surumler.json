@@ -1,5 +1,5 @@
 {
- "aktif": 41,
+ "aktif": 42,
  "surumler": [
   {
    "no": 1,
@@ -246,6 +246,12 @@
    "tarih": "2026-12-24 11:38",
    "commit": "5c466b2793271b2fa887496cf5ad4f0202ac18f8",
    "mesaj": "Güncelle: Gumpop çıktı, Atakan Yar ve Kübra Bacınoğlu branş değişti"
+  },
+  {
+   "no": 42,
+   "tarih": "2026-12-24 12:21",
+   "commit": "0b293783bb46e7cd4456002a34803567573055b2",
+   "mesaj": "Güncelle: DJ Onbeat"
   }
  ]
 }
