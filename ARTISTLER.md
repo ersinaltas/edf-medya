@@ -1,6 +1,6 @@
 # EDF 2027 Artist Listesi
 
-Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **163** afiş, **33** öne çıkan.
+Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **166** afiş, **33** öne çıkan.
 
 | Branş | Artist | Öne çıkan | Drive ID |
 |---|---|---|---|
@@ -124,6 +124,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **163** afiş, *
 | Salsa | CUBAN MAMBO | ☑️ | `1wEZhn_LswukuMVMaZlBPL757b5H5UZos` |
 | Salsa | DİLAY & KORAY |  | `1PJ8yDsThS7V5fjopmA3vxP1ZuxOzpWze` |
 | Salsa | EFE & AYŞENUR |  | `1ecXlEOSv6O3BAnUAuftRnr4B-EqeBfC7` |
+| Salsa | EFE & CAN |  | `1C2eMMh5dPaJm2HuROd2mEMTyCf8MJct5` |
 | Salsa | ELİF ARIBAKAN |  | `12y-bu3qeN4uCeADLoWPqy4SiOelibcri` |
 | Salsa | EMEK & BÜŞRA | ☑️ | `1ESWPzKTCuNTH4dYCj45uoXCWl77BDr3z` |
 | Salsa | ENGİN ORHAN |  | `1Nv0vVVv3gcG8VCPnCXISU4NRbCAfIBBE` |
@@ -137,6 +138,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **163** afiş, *
 | Salsa | MAMBO WORLD DANCERS |  | `1nNeTFK9KSc7MOZEav5GdN39_-vqhHZj6` |
 | Salsa | MELİSA SAHRA KATILMIŞ |  | `1cyGAjOLpAVZMcawjkZvoXt3AfMiHPNcR` |
 | Salsa | MERT MERTKAN |  | `1bRwThZDMHi1h-F7AlEI2CD9bFq7upkly` |
+| Salsa | MURAT DUMAN |  | `1MPcTavI8I6vFRtrL06iXckpdlaN3xOeG` |
 | Salsa | NINA & ZERJON | ☑️ | `1whMRqQ0wkvgfIJQ3ckJbXWvCHp3KriMF` |
 | Salsa | OĞULCAN KALAYCI |  | `1w_zt-Hf8RXyKz7-Fr9oZtZyD1dVy_JPM` |
 | Salsa | RADU MANOLE | ☑️ | `1peoNhee-hZFqKBbqr6eu049P6oUvRezi` |
@@ -149,6 +151,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **163** afiş, *
 | Salsa | TUĞBA ÜTE |  | `1qtvGTSLnQ5gIS_d31pipcJdKnv85LXIJ` |
 | Salsa | TUĞÇE & CENK |  | `1mQTn45cNebEMmdSJhZQAytBsXZHRSOSD` |
 | Salsa | UFUK TAZE |  | `1BtaunTw-taJjYxB8BGOxAFMZ7fqeMedj` |
+| Tango | ALİ DÜZYOL & DİLARA ZEYNEP ÖZBEK |  | `1vRAAZWeiQA0Roth2SeERIxU5_FBKnzCv` |
 | Tango | EBRU SUNGAR |  | `1tuHagqz3NoCTPo6lZcNnSUPf3Iy4Gm0m` |
 | Tango | SELÇUK & YULIA |  | `1X7nsZTObKhJKtTldsOCBdLurjn246Yrs` |
 | Tango | YALÇIN & ÖYKÜM |  | `1PwtY_b7obKl3pt6ZEYF6PI1he7TC2MNx` |
