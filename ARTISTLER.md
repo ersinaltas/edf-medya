@@ -1,6 +1,6 @@
 # EDF 2027 Artist Listesi
 
-Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **166** afiş, **33** öne çıkan.
+Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **165** afiş, **32** öne çıkan.
 
 | Branş | Artist | Öne çıkan | Drive ID |
 |---|---|---|---|
@@ -8,6 +8,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **166** afiş, *
 | Bachata | ALEYNA KAHYAOĞLU |  | `1SAWkgKlKjcCKUlovB9X4SgvFqszGZngY` |
 | Bachata | ALİ FIRAT & ECEM NUR |  | `1WIWeWewpFsYTGoKJs11fhuxwNL2R3kIh` |
 | Bachata | ANIL & EDA |  | `10f09HZJXKreWNHcoW09424Dllv7oCMHu` |
+| Bachata | ATAKAN YAR |  | `1bRtqdjVUH5uvke44zWF36sJGWgsXE_c-` |
 | Bachata | AYŞE TEKİN | ☑️ | `1JRphCflxGjC0je423NEZkyDBfca0iI93` |
 | Bachata | BERKAY & HİLAL |  | `1KQbOkiGvOU0GrU38HXI0_H3Jv4627qvz` |
 | Bachata | BESTE ERDAŞ |  | `1trRUyyOfBGkheOwk_4y7Nxdi-2-kXHbj` |
@@ -61,19 +62,16 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **166** afiş, *
 | Heels | EKİNSU ÖZCAN | ☑️ | `1p03X_LC4AfySee-nOq5IAzjvmTqQlW3R` |
 | Heels | PELİNSU KÜÇÜKÇEŞME |  | `1fG-4KQUxUsOHpm3ebwrKTtIhLVth8lVU` |
 | Hip Hop | ARİFE AKKUŞ |  | `1Rd1CIPSsVyBzCGdxx_PpgTTwSWC3vWfy` |
-| Hip Hop | ATAKAN YAR |  | `1bRtqdjVUH5uvke44zWF36sJGWgsXE_c-` |
 | Hip Hop | BİSER MUTLU | ☑️ | `1t7SAUewXRL_XWq4iisSKwwYex9WjlAXg` |
 | Hip Hop | CEM ULUĞTÜRKKAN |  | `1Zu2ydq0GH-DiCxQRmT7z49bIc6ZYO7We` |
 | Hip Hop | DESEN SARAÇOĞLU |  | `1-O_E5BXzRVOMXY5fLF89XR5_u6-HA4C_` |
 | Hip Hop | FLOW BABAANNE SHOW |  | `1vshwThIaNXlSj7y54ZtlyvVNAVkXxNN-` |
 | Hip Hop | FURKAN COŞKUN (SİNCAP) |  | `1O0TKhXsWH_p6-U0FjnB2Xnk9mNGlpLkf` |
 | Hip Hop | GİZEM NUR ÖZMEN |  | `1PmXy1gbFbYFoHMsCqen-1IwaWgkemv3J` |
-| Hip Hop | GUMPOP | ☑️ | `170cFZ-JvH1VKdbrWtv0D1qjIT2LBM1Cg` |
 | Hip Hop | HAKAN KILIÇ |  | `1L2b1FSwF1nG8WCPdgNM5WYpU9TGULl37` |
 | Hip Hop | HAYAT |  | `1hVOasrlp4gkBZ-GEURuAA2tv88s2N26J` |
 | Hip Hop | İLAYDA ŞAHİNLİ |  | `1TUZJbD5CUWcRNDLsY3NqPse3U-FEiqhp` |
 | Hip Hop | KAAN YILDIZ |  | `1-YwG51VHI2BgWzbB3ioR1q62lPcQpd_f` |
-| Hip Hop | KÜBRA BACINOĞLU | ☑️ | `1ve87Qlwjvb-mqDAjj9xYW7VIvp38Df5a` |
 | Hip Hop | MESUT GÜNEŞ |  | `1m03sTmiHTYCNLWqCLShU-j2ZlcTPfZ7g` |
 | Hip Hop | MUSTAFA ÖZTÜRK |  | `1qIDF5Lver8THx1F9afqPQtucedj-WPbT` |
 | Hip Hop | REDNA |  | `11f-QTG1JNSmwM3lAFwwfdKYsfl1g2o7B` |
@@ -134,6 +132,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **166** afiş, *
 | Salsa | GÜLDEN MELEK | ☑️ | `1kvg-04Wj3XeTvow98SAjhjQAkVXw37UT` |
 | Salsa | HANDE & ERSİN | ☑️ | `1BHt6HyAAViWqD5kqHuQrC_XSa5613qSo` |
 | Salsa | JACOPO & LINDA | ☑️ | `1w_A7Lz7OcF32xxG--nL9Qnb_vHGAELES` |
+| Salsa | KÜBRA BACINOĞLU | ☑️ | `1ve87Qlwjvb-mqDAjj9xYW7VIvp38Df5a` |
 | Salsa | LARA & KAAN |  | `1q8VHTDZNrATkHfkRFFFWxKjzCIDTfOfx` |
 | Salsa | MAMBO WORLD DANCERS |  | `1nNeTFK9KSc7MOZEav5GdN39_-vqhHZj6` |
 | Salsa | MELİSA SAHRA KATILMIŞ |  | `1cyGAjOLpAVZMcawjkZvoXt3AfMiHPNcR` |
