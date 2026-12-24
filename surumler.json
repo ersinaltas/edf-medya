@@ -1,5 +1,5 @@
 {
- "aktif": 40,
+ "aktif": 41,
  "surumler": [
   {
    "no": 1,
@@ -240,6 +240,12 @@
    "tarih": "2026-12-24 11:31",
    "commit": "a94c84de017688fc582837162374e619b56c930d",
    "mesaj": "Güncelle: 3 yeni artist"
+  },
+  {
+   "no": 41,
+   "tarih": "2026-12-24 11:38",
+   "commit": "5c466b2793271b2fa887496cf5ad4f0202ac18f8",
+   "mesaj": "Güncelle: Gumpop çıktı, Atakan Yar ve Kübra Bacınoğlu branş değişti"
   }
  ]
 }

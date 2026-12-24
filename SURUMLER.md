@@ -4,7 +4,8 @@ En yeni üstte. **Aktif** sürüm sitede görünen. Geri dönmek için: `sh tool
 
 | No | Tarih | Commit | Açıklama |
 |---|---|---|---|
-| **v40 (aktif)** | 2026-12-24 11:31 | `a94c84d` | Güncelle: 3 yeni artist |
+| **v41 (aktif)** | 2026-12-24 11:38 | `5c466b2` | Güncelle: Gumpop çıktı, Atakan Yar ve Kübra Bacınoğlu branş değişti |
+| v40 | 2026-12-24 11:31 | `a94c84d` | Güncelle: 3 yeni artist |
 | v39 | 2026-12-23 18:29 | `60f4858` | Güncelle: Alperen Hacıismailoğlu afişi düzeltildi |
 | v38 | 2026-12-23 15:53 | `c39ab2d` | Güncelle: 5 yeni artist |
 | v37 | 2026-12-23 15:38 | `7fe83ec` | Güncelle: Oğulcan Kalaycı eklendi, Mert Asrav çıktı |
