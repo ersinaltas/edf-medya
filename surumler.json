@@ -1,5 +1,5 @@
 {
- "aktif": 39,
+ "aktif": 40,
  "surumler": [
   {
    "no": 1,
@@ -234,6 +234,12 @@
    "tarih": "2026-12-23 18:29",
    "commit": "60f4858d423ef0f162ac2dd64fc43f37a517f5cc",
    "mesaj": "Güncelle: Alperen Hacıismailoğlu afişi düzeltildi"
+  },
+  {
+   "no": 40,
+   "tarih": "2026-12-24 11:31",
+   "commit": "a94c84de017688fc582837162374e619b56c930d",
+   "mesaj": "Güncelle: 3 yeni artist"
   }
  ]
 }
