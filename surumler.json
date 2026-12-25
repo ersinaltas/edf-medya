@@ -1,5 +1,5 @@
 {
- "aktif": 42,
+ "aktif": 43,
  "surumler": [
   {
    "no": 1,
@@ -252,6 +252,12 @@
    "tarih": "2026-12-24 12:21",
    "commit": "0b293783bb46e7cd4456002a34803567573055b2",
    "mesaj": "Güncelle: DJ Onbeat"
+  },
+  {
+   "no": 43,
+   "tarih": "2026-12-26 02:15",
+   "commit": "ff6ea2d8b1db77691c2fcec21cc9ed6b846aacc3",
+   "mesaj": "Yarışmalar: Kids OPEN iptal, sayfadan kaldırıldı"
   }
  ]
 }

@@ -4,7 +4,8 @@ En yeni üstte. **Aktif** sürüm sitede görünen. Geri dönmek için: `sh tool
 
 | No | Tarih | Commit | Açıklama |
 |---|---|---|---|
-| **v42 (aktif)** | 2026-12-24 12:21 | `0b29378` | Güncelle: DJ Onbeat |
+| **v43 (aktif)** | 2026-12-26 02:15 | `ff6ea2d` | Yarışmalar: Kids OPEN iptal, sayfadan kaldırıldı |
+| v42 | 2026-12-24 12:21 | `0b29378` | Güncelle: DJ Onbeat |
 | v41 | 2026-12-24 11:38 | `5c466b2` | Güncelle: Gumpop çıktı, Atakan Yar ve Kübra Bacınoğlu branş değişti |
 | v40 | 2026-12-24 11:31 | `a94c84d` | Güncelle: 3 yeni artist |
 | v39 | 2026-12-23 18:29 | `60f4858` | Güncelle: Alperen Hacıismailoğlu afişi düzeltildi |
