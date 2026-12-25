@@ -18,6 +18,7 @@ var AYAR = {
 /* Formda sorulabilecek alanlar. Yarışmalar sekmesindeki "Alanlar" sütununa bu anahtarlar yazılır. */
 var ALAN = {
   brans:       { baslik: 'Branş',                  zorunlu: true,  tur: 'secim' },  /* seçenekler: Yarışmalar → Branşlar */
+  rol:         { baslik: 'Rol',                    zorunlu: true,  tur: 'tek' },    /* tek seçim: Yarışmalar → Roller (boşsa Leader; Follower) */
   ad:          { baslik: 'Ad Soyad',               zorunlu: true,  tur: 'metin' },
   dogum:       { baslik: 'Doğum Tarihi',           zorunlu: true,  tur: 'tarih' },
   okul:        { baslik: 'Dans Okulu / Eğitmen',   zorunlu: false, tur: 'metin' },
@@ -61,6 +62,8 @@ function yarismalar_() {
       alanlar: String(al('Alanlar') || '').split(',').map(kirp_).filter(function (a) { return ALAN[a]; }),
       sonKayit: son instanceof Date ? Utilities.formatDate(son, AYAR.SAAT_DILIMI, 'yyyy-MM-dd') : kirp_(son),
       branslar: String(al('Branşlar') || '').split(';').map(kirp_).filter(String),
+      roller: (String(al('Roller') || '').split(';').map(kirp_).filter(String).length ? String(al('Roller')).split(';').map(kirp_).filter(String) : ['Leader', 'Follower']),
+      rolKontenjan: +al('Rol Kontenjanı') || 0,
       kontenjan: +al('Kontenjan') || 0, ucret: kirp_(al('Ücret')), durum: kirp_(al('Durum')) || 'Açık',
       sekme: kirp_(al('Kayıt Sekmesi')) || kirp_(al('Kod')), sira: +al('Sıra') || 99
     };
@@ -83,13 +86,14 @@ function kidsMi_(y) { return y.alanlar.indexOf('veli_ad') >= 0; }
 
 function kayitSayisi_(y) {
   var sh = SpreadsheetApp.getActive().getSheetByName(y.sekme);
-  if (!sh || sh.getLastRow() < 2) return { toplam: 0, gruplar: {} };
+  if (!sh || sh.getLastRow() < 2) return { toplam: 0, gruplar: {}, roller: {} };
   var v = sh.getRange(1, 1, sh.getLastRow(), sh.getLastColumn()).getValues(), bas = v.shift().map(kirp_);
-  var d = bas.indexOf('Durum'), g = bas.indexOf('Yaş Grubu'), s = { toplam: 0, gruplar: {} };
+  var d = bas.indexOf('Durum'), g = bas.indexOf('Yaş Grubu'), ro = bas.indexOf('Rol'), s = { toplam: 0, gruplar: {}, roller: {} };
   v.forEach(function (r) {
     if (!kirp_(r[0]) || (d >= 0 && sade_(r[d]) === 'iptal')) return;
     s.toplam++;
     if (g >= 0 && r[g]) s.gruplar[r[g]] = (s.gruplar[r[g]] || 0) + 1;
+    if (ro >= 0 && r[ro]) s.roller[r[ro]] = (s.roller[r[ro]] || 0) + 1;
   });
   return s;
 }
@@ -104,6 +108,7 @@ function durum_(y, say) {
     if (bugun > y.sonKayit) return 'sure';
   }
   if (y.kontenjan && say.toplam >= y.kontenjan) return 'dolu';
+  if (y.rolKontenjan && y.alanlar.indexOf('rol') >= 0 && y.roller.every(function (x) { return (say.roller[x] || 0) >= y.rolKontenjan; })) return 'dolu';
   return 'acik';
 }
 
@@ -114,6 +119,8 @@ function doGet() {
     return {
       kod: y.kod, ad: y.ad, stil: y.stil, kategori: y.kategori, aciklama: y.aciklama, gun: y.gun, saat: y.saat, salon: y.salon,
       yasYili: y.yasYili, gruplar: y.gruplar, alanlar: y.alanlar, branslar: y.branslar, sonKayit: y.sonKayit, kontenjan: y.kontenjan, ucret: y.ucret,
+      roller: y.roller, rolKontenjan: y.rolKontenjan,
+      rolDolu: y.rolKontenjan ? y.roller.filter(function (x) { return (say.roller[x] || 0) >= y.rolKontenjan; }) : [],
       durum: durum_(y, say), kayit: say.toplam, grupKayit: say.gruplar
     };
   });
@@ -137,6 +144,12 @@ function doPost(e) {
     var v = istek.veri || {}, satir = {}, grup = '';
     for (var i = 0; i < y.alanlar.length; i++) {
       var a = y.alanlar[i], t = ALAN[a], deger = v[a];
+      if (t.tur === 'tek') {
+        var rol = kirp_(Array.isArray(deger) ? deger[0] : deger);
+        if (y.roller.indexOf(rol) < 0) return hata_(t.baslik + ' seçmelisin.');
+        if (y.rolKontenjan && (say.roller[rol] || 0) >= y.rolKontenjan) return hata_(rol + ' kontenjanı doldu.');
+        satir[t.baslik] = rol; continue;
+      }
       if (t.tur === 'secim') {
         var secilen = (Array.isArray(deger) ? deger : [deger]).map(kirp_).filter(function (x) { return y.branslar.indexOf(x) >= 0; });
         if (!secilen.length && t.zorunlu) return hata_(t.baslik + ' seçmelisin.');

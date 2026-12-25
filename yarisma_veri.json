@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "kod": "MM",
+  "ad": "Lindy Hop Mix & Match",
+  "stil": "Lindy Hop",
+  "kategori": "Mix & Match",
+  "aciklama": "Leader ya da Follower olarak tek başına kaydol; partnerler yarışmada kurayla eşleşir. Tek kategori.\nKatılım için Swing Pass ya da Full Pass zorunludur.",
+  "gun": "",
+  "saat": "",
+  "salon": "",
+  "yasYili": 0,
+  "gruplar": [],
+  "alanlar": [
+   "ad",
+   "eposta"
+  ],
+  "branslar": [],
+  "sonKayit": "",
+  "kontenjan": 0,
+  "ucret": "",
+  "durum": "yakinda",
+  "kayit": 0
+ }
+]

@@ -90,3 +90,5 @@
 #edf-yr .sc input:checked+span:before{background:var(--ye);border-color:var(--ye)}
 #edf-yr .sc input:focus-visible+span{outline:3px solid var(--rd);outline-offset:2px}
 #edf-yr .al.hata .sc span{border-color:var(--rd)}
+#edf-yr .sc input[type=radio]+span:before{border-radius:50%}
+#edf-yr .sc label.dl{cursor:not-allowed;opacity:.45}

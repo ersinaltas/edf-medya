@@ -18,6 +18,7 @@ except Exception:
 Y = json.load(open(VY)) if os.path.exists(VY) else []
 L = json.load(open(os.path.join(ROOT, 'program_listeler.json')))
 renk = {s[0].lower(): (s[2].split() or ['#1B2E4A'])[0] for s in L['stil'] if len(s) > 2 and s[2]}
+renk.setdefault('lindy hop', renk.get('swing', '#C98B2B')); renk.setdefault('tango', '#8E2A4D')
 css = open(os.path.join(ROOT, 'web', 'yarisma.css')).read()
 js = open(os.path.join(ROOT, 'web', 'yarisma.js')).read()
 veri = json.dumps({'api': API, 'renkler': renk, 'yarismalar': Y}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')

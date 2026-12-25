@@ -90,7 +90,9 @@
 #edf-yr .sc input:checked+span:before{background:var(--ye);border-color:var(--ye)}
 #edf-yr .sc input:focus-visible+span{outline:3px solid var(--rd);outline-offset:2px}
 #edf-yr .al.hata .sc span{border-color:var(--rd)}
-</style><div class="hd"><h2>EDF 2027 <span>Yarışmalar</span></h2><div class="meta">3–7 Şubat 2027 · Tasigo Hotel, Eskişehir</div></div><div class="fl" role="group" aria-label="Kategoriye göre filtrele" hidden></div><div class="ls"></div><div class="ft">Sorular için <a href="mailto:info@edfturkey.com">info@edfturkey.com</a>. Kayıt bilgilerin yalnızca organizasyon ekibiyle paylaşılır.</div><script type="application/json" class="veri">{"api":"https://script.google.com/macros/s/AKfycbx82pZatVdI2YAZGF__34yzxJoa6nTSMFxBIcKXZB684m2c1bFvjNC6MEulLqkgM0ZQXg/exec","renkler":{"salsa":"#E44351","bachata":"#29649D","kizomba":"#EF6A64","hip hop":"#41B8A6","heels":"#FF5994","jazz":"#E9A97E","swing":"#C98B2B","breaking":"#4A5568","k-pop":"#7B61FF","modern":"#5E8CA6","zumba":"#3CB44B","oryantal":"#B04FD9","party":"#1B2E4A","show":"#F0E559","competition":"#9B7BD4","free time":"#F1EEE7"},"yarismalar":[]}</script><script>/* EDF yarışmalar sayfası + kayıt formu.
+#edf-yr .sc input[type=radio]+span:before{border-radius:50%}
+#edf-yr .sc label.dl{cursor:not-allowed;opacity:.45}
+</style><div class="hd"><h2>EDF 2027 <span>Yarışmalar</span></h2><div class="meta">3–7 Şubat 2027 · Tasigo Hotel, Eskişehir</div></div><div class="fl" role="group" aria-label="Kategoriye göre filtrele" hidden></div><div class="ls"></div><div class="ft">Sorular için <a href="mailto:info@edfturkey.com">info@edfturkey.com</a>. Kayıt bilgilerin yalnızca organizasyon ekibiyle paylaşılır.</div><script type="application/json" class="veri">{"api":"https://script.google.com/macros/s/AKfycbx82pZatVdI2YAZGF__34yzxJoa6nTSMFxBIcKXZB684m2c1bFvjNC6MEulLqkgM0ZQXg/exec","renkler":{"salsa":"#E44351","bachata":"#29649D","kizomba":"#EF6A64","hip hop":"#41B8A6","heels":"#FF5994","jazz":"#E9A97E","swing":"#C98B2B","breaking":"#4A5568","k-pop":"#7B61FF","modern":"#5E8CA6","zumba":"#3CB44B","oryantal":"#B04FD9","party":"#1B2E4A","show":"#F0E559","competition":"#9B7BD4","free time":"#F1EEE7","lindy hop":"#C98B2B","tango":"#8E2A4D"},"yarismalar":[{"kod":"MM","ad":"Lindy Hop Mix & Match","stil":"Lindy Hop","kategori":"Mix & Match","aciklama":"Leader ya da Follower olarak tek başına kaydol; partnerler yarışmada kurayla eşleşir. Tek kategori.\nKatılım için Swing Pass ya da Full Pass zorunludur.","gun":"","saat":"","salon":"","yasYili":0,"gruplar":[],"alanlar":["ad","eposta"],"branslar":[],"sonKayit":"","kontenjan":0,"ucret":"","durum":"yakinda","kayit":0}]}</script><script>/* EDF yarışmalar sayfası + kayıt formu.
    Yarışma bilgileri "EDF 2027 Yarışma Kayıtları" tablosundaki Yarışmalar sekmesinden, Apps Script servisi üzerinden gelir.
    Kayıt formu veriyi doğrudan servise gönderir; kişisel veri sitede tutulmaz ve hiçbir yerde gösterilmez. */
 (function () {
@@ -105,6 +107,7 @@
   /* Formda sorulabilecek alanlar (servisteki ALAN listesiyle aynı anahtarlar) */
   var ALAN = {
     brans: { e: 'Branş', t: 'secim', z: 1 },
+    rol: { e: 'Rol', t: 'tek', z: 1 },
     ad: { e: 'Ad Soyad', t: 'text', ac: 'name', z: 1 },
     dogum: { e: 'Doğum Tarihi', t: 'date', z: 1 },
     okul: { e: 'Dans Okulu / Eğitmen', t: 'text', z: 0, y: 'Örn. Depo Dans / Emre Güler' },
@@ -132,7 +135,7 @@
   function kvkkMetni(y) {
     return 'KİŞİSEL VERİLERİN KORUNMASI · AYDINLATMA METNİ (özet)\n\n' +
       'Veri sorumlusu: EDF · Eskişehir Dans Festivali (info@edfturkey.com).\n' +
-      'İşlenen veriler: Formda verdiğin ad soyad, doğum tarihi, şehir, dans okulu, ' + (kids(y) ? 'veli ad soyad, ' : '') + 'telefon ve e-posta bilgileri.\n' +
+      'İşlenen veriler: Formda verdiğin ' + y.alanlar.filter(function (a) { return ALAN[a] && ALAN[a].t !== 'onay'; }).map(function (a) { return ALAN[a].e.toLocaleLowerCase('tr'); }).join(', ') + ' bilgileri.\n' +
       'Amaç: ' + y.ad + ' kaydının alınması, yaş grubunun belirlenmesi, yarışma organizasyonu ve seninle iletişim kurulması.\n' +
       'Saklama: Bilgiler yalnızca organizasyon ekibinin erişebildiği kapalı bir tabloda tutulur, üçüncü kişilerle paylaşılmaz ve festival sonrasında makul süre içinde silinir.\n' +
       'Haklar: KVKK 11. madde kapsamındaki haklarını (bilgi alma, düzeltme, silme vb.) info@edfturkey.com adresine yazarak kullanabilirsin.';
@@ -141,6 +144,8 @@
   function alanHtml(y, a) {
     var t = ALAN[a]; if (!t) return '';
     var id = 'yr-' + y.kod + '-' + a;
+    if (t.t === 'tek') return '<div class="al gen"><span class="lb">' + esc(t.e) + '</span><div class="sc">' +
+      (y.roller || []).map(function (b) { var dolu = (y.rolDolu || []).indexOf(b) >= 0; return '<label' + (dolu ? ' class="dl"' : '') + '><input type="radio" name="' + a + '" value="' + esc(b) + '"' + (dolu ? ' disabled' : '') + '><span lang="en">' + esc(b) + (dolu ? ' · doldu' : '') + '</span></label>'; }).join('') + '</div><span class="hm"></span></div>';
     if (t.t === 'secim') return '<div class="al gen"><span class="lb">' + esc(t.e) + ' <em>(birden fazla seçebilirsin)</em></span><div class="sc">' +
       (y.branslar || []).map(function (b) { return '<label><input type="checkbox" name="' + a + '" value="' + esc(b) + '"><span lang="en">' + esc(b) + '</span></label>'; }).join('') + '</div><span class="hm"></span></div>';
     if (t.t === 'onay') return '<label class="on"><input type="checkbox" name="' + a + '"><span>' + esc(t.e) + '</span></label>';
@@ -158,6 +163,7 @@
     bilgi.push(['Tarih · Saat', y.gun || y.saat ? [y.gun, y.saat].filter(Boolean).join(' · ') : 'Yakında açıklanacak']);
     if (y.salon) bilgi.push(['Salon', y.salon]);
     if (y.sonKayit) bilgi.push(['Son kayıt', tarihYaz(y.sonKayit)]);
+    if (y.rolKontenjan) bilgi.push(['Kontenjan', (y.roller || []).map(function (b) { return y.rolKontenjan + ' ' + b; }).join(' · ')]);
     if (y.ucret) bilgi.push(['Kayıt ücreti', y.ucret]);
     var kisa = y.alanlar.filter(function (a) { return ALAN[a] && ALAN[a].t !== 'onay'; });
     var onaylar = y.alanlar.filter(function (a) { return ALAN[a] && ALAN[a].t === 'onay'; });
@@ -208,6 +214,7 @@
       function hata(el, m) { var al = el.closest('.al,.on'); al.classList.add('hata'); var h = al.querySelector('.hm'); if (h) h.textContent = m; if (!ilk) ilk = el; }
       y.alanlar.forEach(function (a) {
         var t = ALAN[a], el = f.querySelector('[name="' + a + '"]'); if (!t || !el) return;
+        if (t.t === 'tek') { var sx = f.querySelector('[name="' + a + '"]:checked'); veri[a] = sx ? sx.value : ''; if (!veri[a] && t.z) hata(el, 'Rolünü seç.'); return; }
         if (t.t === 'secim') { veri[a] = [].map.call(f.querySelectorAll('[name="' + a + '"]:checked'), function (x) { return x.value; }); if (!veri[a].length && t.z) hata(el, 'En az bir branş seç.'); return; }
         if (t.t === 'onay') { veri[a] = el.checked; return; }
         var v = el.value.trim(); veri[a] = v;

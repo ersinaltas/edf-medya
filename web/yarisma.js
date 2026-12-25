@@ -13,6 +13,7 @@
   /* Formda sorulabilecek alanlar (servisteki ALAN listesiyle aynı anahtarlar) */
   var ALAN = {
     brans: { e: 'Branş', t: 'secim', z: 1 },
+    rol: { e: 'Rol', t: 'tek', z: 1 },
     ad: { e: 'Ad Soyad', t: 'text', ac: 'name', z: 1 },
     dogum: { e: 'Doğum Tarihi', t: 'date', z: 1 },
     okul: { e: 'Dans Okulu / Eğitmen', t: 'text', z: 0, y: 'Örn. Depo Dans / Emre Güler' },
@@ -40,7 +41,7 @@
   function kvkkMetni(y) {
     return 'KİŞİSEL VERİLERİN KORUNMASI · AYDINLATMA METNİ (özet)\n\n' +
       'Veri sorumlusu: EDF · Eskişehir Dans Festivali (info@edfturkey.com).\n' +
-      'İşlenen veriler: Formda verdiğin ad soyad, doğum tarihi, şehir, dans okulu, ' + (kids(y) ? 'veli ad soyad, ' : '') + 'telefon ve e-posta bilgileri.\n' +
+      'İşlenen veriler: Formda verdiğin ' + y.alanlar.filter(function (a) { return ALAN[a] && ALAN[a].t !== 'onay'; }).map(function (a) { return ALAN[a].e.toLocaleLowerCase('tr'); }).join(', ') + ' bilgileri.\n' +
       'Amaç: ' + y.ad + ' kaydının alınması, yaş grubunun belirlenmesi, yarışma organizasyonu ve seninle iletişim kurulması.\n' +
       'Saklama: Bilgiler yalnızca organizasyon ekibinin erişebildiği kapalı bir tabloda tutulur, üçüncü kişilerle paylaşılmaz ve festival sonrasında makul süre içinde silinir.\n' +
       'Haklar: KVKK 11. madde kapsamındaki haklarını (bilgi alma, düzeltme, silme vb.) info@edfturkey.com adresine yazarak kullanabilirsin.';
@@ -49,6 +50,8 @@
   function alanHtml(y, a) {
     var t = ALAN[a]; if (!t) return '';
     var id = 'yr-' + y.kod + '-' + a;
+    if (t.t === 'tek') return '<div class="al gen"><span class="lb">' + esc(t.e) + '</span><div class="sc">' +
+      (y.roller || []).map(function (b) { var dolu = (y.rolDolu || []).indexOf(b) >= 0; return '<label' + (dolu ? ' class="dl"' : '') + '><input type="radio" name="' + a + '" value="' + esc(b) + '"' + (dolu ? ' disabled' : '') + '><span lang="en">' + esc(b) + (dolu ? ' · doldu' : '') + '</span></label>'; }).join('') + '</div><span class="hm"></span></div>';
     if (t.t === 'secim') return '<div class="al gen"><span class="lb">' + esc(t.e) + ' <em>(birden fazla seçebilirsin)</em></span><div class="sc">' +
       (y.branslar || []).map(function (b) { return '<label><input type="checkbox" name="' + a + '" value="' + esc(b) + '"><span lang="en">' + esc(b) + '</span></label>'; }).join('') + '</div><span class="hm"></span></div>';
     if (t.t === 'onay') return '<label class="on"><input type="checkbox" name="' + a + '"><span>' + esc(t.e) + '</span></label>';
@@ -66,6 +69,7 @@
     bilgi.push(['Tarih · Saat', y.gun || y.saat ? [y.gun, y.saat].filter(Boolean).join(' · ') : 'Yakında açıklanacak']);
     if (y.salon) bilgi.push(['Salon', y.salon]);
     if (y.sonKayit) bilgi.push(['Son kayıt', tarihYaz(y.sonKayit)]);
+    if (y.rolKontenjan) bilgi.push(['Kontenjan', (y.roller || []).map(function (b) { return y.rolKontenjan + ' ' + b; }).join(' · ')]);
     if (y.ucret) bilgi.push(['Kayıt ücreti', y.ucret]);
     var kisa = y.alanlar.filter(function (a) { return ALAN[a] && ALAN[a].t !== 'onay'; });
     var onaylar = y.alanlar.filter(function (a) { return ALAN[a] && ALAN[a].t === 'onay'; });
@@ -116,6 +120,7 @@
       function hata(el, m) { var al = el.closest('.al,.on'); al.classList.add('hata'); var h = al.querySelector('.hm'); if (h) h.textContent = m; if (!ilk) ilk = el; }
       y.alanlar.forEach(function (a) {
         var t = ALAN[a], el = f.querySelector('[name="' + a + '"]'); if (!t || !el) return;
+        if (t.t === 'tek') { var sx = f.querySelector('[name="' + a + '"]:checked'); veri[a] = sx ? sx.value : ''; if (!veri[a] && t.z) hata(el, 'Rolünü seç.'); return; }
         if (t.t === 'secim') { veri[a] = [].map.call(f.querySelectorAll('[name="' + a + '"]:checked'), function (x) { return x.value; }); if (!veri[a].length && t.z) hata(el, 'En az bir branş seç.'); return; }
         if (t.t === 'onay') { veri[a] = el.checked; return; }
         var v = el.value.trim(); veri[a] = v;
