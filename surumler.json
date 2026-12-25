@@ -1,5 +1,5 @@
 {
- "aktif": 43,
+ "aktif": 44,
  "surumler": [
   {
    "no": 1,
@@ -258,6 +258,12 @@
    "tarih": "2026-12-26 02:15",
    "commit": "ff6ea2d8b1db77691c2fcec21cc9ed6b846aacc3",
    "mesaj": "Yarışmalar: Kids OPEN iptal, sayfadan kaldırıldı"
+  },
+  {
+   "no": 44,
+   "tarih": "2026-12-26 02:38",
+   "commit": "db9eaecdba11538f97c2ddd11bdba11b24cf0457",
+   "mesaj": ""
   }
  ]
 }
