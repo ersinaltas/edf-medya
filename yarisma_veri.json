@@ -12,13 +12,20 @@
   "gruplar": [],
   "alanlar": [
    "ad",
+   "rol",
    "eposta"
   ],
   "branslar": [],
   "sonKayit": "",
   "kontenjan": 0,
   "ucret": "",
-  "durum": "yakinda",
+  "roller": [
+   "Leader",
+   "Follower"
+  ],
+  "rolKontenjan": 30,
+  "rolDolu": [],
+  "durum": "acik",
   "kayit": 0
  }
 ]
