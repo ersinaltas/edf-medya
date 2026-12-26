@@ -1,5 +1,5 @@
 {
- "aktif": 45,
+ "aktif": 46,
  "surumler": [
   {
    "no": 1,
@@ -269,6 +269,12 @@
    "no": 45,
    "tarih": "2026-12-26 02:57",
    "commit": "5b2e51090118599b36c1b17c7ab7377aba27422d",
+   "mesaj": ""
+  },
+  {
+   "no": 46,
+   "tarih": "2026-12-26 03:12",
+   "commit": "67a6861cdbfbadf6e0ba75c2d7d1d9ce4906efe2",
    "mesaj": ""
   }
  ]

@@ -4,7 +4,8 @@ En yeni üstte. **Aktif** sürüm sitede görünen. Geri dönmek için: `sh tool
 
 | No | Tarih | Commit | Açıklama |
 |---|---|---|---|
-| **v45 (aktif)** | 2026-12-26 02:57 | `5b2e510` |  |
+| **v46 (aktif)** | 2026-12-26 03:12 | `67a6861` |  |
+| v45 | 2026-12-26 02:57 | `5b2e510` |  |
 | v44 | 2026-12-26 02:38 | `db9eaec` |  |
 | v43 | 2026-12-26 02:15 | `ff6ea2d` | Yarışmalar: Kids OPEN iptal, sayfadan kaldırıldı |
 | v42 | 2026-12-24 12:21 | `0b29378` | Güncelle: DJ Onbeat |
