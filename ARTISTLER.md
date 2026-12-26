@@ -1,11 +1,12 @@
 # EDF 2027 Artist Listesi
 
-Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **166** afiş, **32** öne çıkan.
+Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **173** afiş, **32** öne çıkan.
 
 | Branş | Artist | Öne çıkan | Drive ID |
 |---|---|---|---|
 | Bachata | ABDEL & LETY | ☑️ | `1Y4lGNwAlwZSMlg0jtmViYxZ9G071WA31` |
 | Bachata | ALEYNA KAHYAOĞLU |  | `1SAWkgKlKjcCKUlovB9X4SgvFqszGZngY` |
+| Bachata | ALİ & BUSE |  | `1K2wrzHpqqeHF1Dn9NLqM0cviLGil-IJ8` |
 | Bachata | ALİ FIRAT & ECEM NUR |  | `1WIWeWewpFsYTGoKJs11fhuxwNL2R3kIh` |
 | Bachata | ANIL & EDA |  | `10f09HZJXKreWNHcoW09424Dllv7oCMHu` |
 | Bachata | ATAKAN YAR |  | `1bRtqdjVUH5uvke44zWF36sJGWgsXE_c-` |
@@ -40,9 +41,11 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **166** afiş, *
 | Bachata | PINAR & AYKUTALP |  | `1qkZe-LapQ39H0fayE01w0Heyy5outl6c` |
 | Bachata | SHEYDA MARDANİ |  | `1Zuy5I4KqJL95sl2IBhRQH7W2aXMjhCgA` |
 | Bachata | SİMGE METİN |  | `1vY53RQXwu65jhvZTbIaWJdrSx7Tr0772` |
+| Bachata | SONGÜL YAŞAR |  | `1U3Wv-Dl2xdaPHUm3OSOneQDIlnI3U03Y` |
 | Bachata | STEPHANIE LUCERO | ☑️ | `1pjYlEjTUwgK9pBOCkB2iLlgX2o1-i3Xt` |
 | Bachata | TONIO KAN | ☑️ | `13-ZI7NpisI2Lwu61lmg8oKDbSgf6WGv7` |
 | Bachata | UTKU & GÖZDE |  | `1t4QI2lqILBRAxdEkOXSbAsBHT5b5rBTY` |
+| Bachata | YALÇIN ÇOBAN |  | `1C-rEbjpw8ZLgFyGHTPcPxl1-B6RnhNuk` |
 | DJ | DJ ALP |  | `1TQuIdCrRkLtdRb2fSomKC6G39TAjoXcK` |
 | DJ | DJ ANIL |  | `1x7jOITufszyfxfLOdqp0WuY2Fp08dtGY` |
 | DJ | DJ ARZU |  | `1sX-XS9Jf_4iuFDHPqPZoygBldBXGH5g4` |
@@ -52,6 +55,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **166** afiş, *
 | DJ | DJ MERT YILDIRIM |  | `12jU7Tf7Sgl4npoSZa9g5DWKPj2rttPZH` |
 | DJ | DJ MURAT ÇOLAKEL |  | `14aefmfXNGNakWmyfPvrLXBEevlMQjuOJ` |
 | DJ | DJ ONBEAT |  | `1uLs-XsP8TX6rqdqGAJtLgJl7VJm_WnsE` |
+| DJ | DJ ORHUN |  | `1o4kWM_Bb5Y8KhCQ3oXwlXDIJgO3_I3S6` |
 | DJ | DJ P |  | `1MwSuJhZq9NYT_ciZp582_AmvITrZ1rRJ` |
 | DJ | DJ POETA |  | `1dTsQzGgdCd4wdBp1kGcYNGt3H7e8fpeb` |
 | DJ | DJ THE ESER |  | `1B5dIOtFZc66T9WySsX1wqQro3EqEF9w_` |
@@ -76,6 +80,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **166** afiş, *
 | Hip Hop | MESUT GÜNEŞ |  | `1m03sTmiHTYCNLWqCLShU-j2ZlcTPfZ7g` |
 | Hip Hop | MUSTAFA ÖZTÜRK |  | `1qIDF5Lver8THx1F9afqPQtucedj-WPbT` |
 | Hip Hop | REDNA |  | `11f-QTG1JNSmwM3lAFwwfdKYsfl1g2o7B` |
+| Hip Hop | REDTRACE SHOW TEAM |  | `1c_BwHsJPXsE3ye3qNr6u-dhvmrQOLyRk` |
 | Hip Hop | SNAYPE FLOW |  | `1wp1HxeRBzrNu1SP552hn6UNhXdVnoKAm` |
 | Hip Hop | TALHA BATDAL |  | `1_V4n9dRCp6gH7qES1GPmVowaGYSb5NhZ` |
 | Hip Hop | ZEHRA SOLAK |  | `1BRAc7ySSlZnUlrn7B-dGbz3Tlz5d8aA_` |
@@ -122,6 +127,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **166** afiş, *
 | Salsa | CHICAS DE STELLA BY TUĞÇE ERDOĞAN |  | `1-4-1qjNJ5xGottwjBti6tl6gZUzeWqqH` |
 | Salsa | CUBAN MAMBO | ☑️ | `1wEZhn_LswukuMVMaZlBPL757b5H5UZos` |
 | Salsa | DİLAY & KORAY |  | `1PJ8yDsThS7V5fjopmA3vxP1ZuxOzpWze` |
+| Salsa | DOĞUKAN & DENİZ |  | `1CYMAQfQJis8tdxZPVV3BwDRvuJVJbRBI` |
 | Salsa | EFE & AYŞENUR |  | `1ecXlEOSv6O3BAnUAuftRnr4B-EqeBfC7` |
 | Salsa | EFE & CAN |  | `1C2eMMh5dPaJm2HuROd2mEMTyCf8MJct5` |
 | Salsa | ELİF ARIBAKAN |  | `12y-bu3qeN4uCeADLoWPqy4SiOelibcri` |
@@ -129,6 +135,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **166** afiş, *
 | Salsa | ENGİN ORHAN |  | `1Nv0vVVv3gcG8VCPnCXISU4NRbCAfIBBE` |
 | Salsa | ERDİK ŞADILLIOĞLU |  | `14w1GxCSNKXNCc8dwDKwMN5xkZTPpt9qg` |
 | Salsa | ERİM KEKLİKOĞLU |  | `1hptKvvlEUZURb2XszsPldHU-T-mkKARE` |
+| Salsa | EZGİ SAHİLLİOĞLU |  | `1cIbiy9veWfTO7qWv4PurQpd6g3z8i1EN` |
 | Salsa | GÖRKEM ÇİTİM |  | `1vdXfNIQQyXu_dv16B4F61Yy_i5MhKl86` |
 | Salsa | GÜLDEN MELEK | ☑️ | `1kvg-04Wj3XeTvow98SAjhjQAkVXw37UT` |
 | Salsa | HANDE & ERSİN | ☑️ | `1BHt6HyAAViWqD5kqHuQrC_XSa5613qSo` |
@@ -157,7 +164,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **166** afiş, *
 | Tango | YALÇIN & ÖYKÜM |  | `1PwtY_b7obKl3pt6ZEYF6PI1he7TC2MNx` |
 | Zumba | CANER MASAK |  | `1N2SYCwdi64gDBvlHfp6YUBChd8sMwIjr` |
 | Zumba | CEM EREN SEVİNÇER |  | `11Vyt67ZJWg3Rj4vLbPYLJo9uvBOnxuv4` |
-| Zumba | ÇETİN KAHVECİ |  | `1f4RuJYpJGI6BvAEM6TY0M0c_kNLjzasN` |
+| Zumba | ÇETİN KAHVECİ |  | `1LD9P9Qp4sGAtL3oICinQ9lj5Nwnay9b6` |
 | Zumba | CRISA NAE |  | `1OD0n-pTRthSpeIFaReIq-GFTfQ5LTPuv` |
 | Zumba | DİDEM ZEYBEK | ☑️ | `1L9fD3YF64H0sBgvulxQW7us-19rSaagO` |
 | Zumba | EŞREF ERÖZ |  | `1Pn45Gi8i1MGzBtccsazHUIHnp3aT5akt` |
