@@ -1,5 +1,5 @@
 {
- "aktif": 2,
+ "aktif": 3,
  "depolar": {
   "1": {
    "ad": "edf-medya",
@@ -9,6 +9,11 @@
    "ad": "edf-medya-2",
    "yol": "../edf-medya-2",
    "surum": "0012b5fd4c482eddc062df1f016d5351522164e3"
+  },
+  "3": {
+   "ad": "edf-medya-3",
+   "yol": "../edf-medya-3",
+   "surum": "77056abde500912b53e56e2bb34facb1caecb307"
   }
  }
 }

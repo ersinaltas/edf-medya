@@ -1,12 +1,13 @@
 # EDF 2027 Artist Listesi
 
-Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **173** afiş, **32** öne çıkan.
+Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **179** afiş, **32** öne çıkan.
 
 | Branş | Artist | Öne çıkan | Drive ID |
 |---|---|---|---|
 | Bachata | ABDEL & LETY | ☑️ | `1Y4lGNwAlwZSMlg0jtmViYxZ9G071WA31` |
 | Bachata | ALEYNA KAHYAOĞLU |  | `1SAWkgKlKjcCKUlovB9X4SgvFqszGZngY` |
 | Bachata | ALİ & BUSE |  | `1K2wrzHpqqeHF1Dn9NLqM0cviLGil-IJ8` |
+| Bachata | ALİ ABAK |  | `1hPiRxv8w_Ttd_1YU6tU6Nt0es1PIOvZf` |
 | Bachata | ALİ FIRAT & ECEM NUR |  | `1WIWeWewpFsYTGoKJs11fhuxwNL2R3kIh` |
 | Bachata | ANIL & EDA |  | `10f09HZJXKreWNHcoW09424Dllv7oCMHu` |
 | Bachata | ATAKAN YAR |  | `1bRtqdjVUH5uvke44zWF36sJGWgsXE_c-` |
@@ -67,9 +68,13 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **173** afiş, *
 | Heels | EKİNSU ÖZCAN | ☑️ | `1p03X_LC4AfySee-nOq5IAzjvmTqQlW3R` |
 | Heels | PELİNSU KÜÇÜKÇEŞME |  | `1fG-4KQUxUsOHpm3ebwrKTtIhLVth8lVU` |
 | Hip Hop | ARİFE AKKUŞ |  | `1Rd1CIPSsVyBzCGdxx_PpgTTwSWC3vWfy` |
+| Hip Hop | AZRA KORKMAZ |  | `1fC7K1-2xOEWMU_71xOvG4p97X3SSVzzN` |
 | Hip Hop | BİSER MUTLU | ☑️ | `1t7SAUewXRL_XWq4iisSKwwYex9WjlAXg` |
 | Hip Hop | CEM ULUĞTÜRKKAN |  | `1Zu2ydq0GH-DiCxQRmT7z49bIc6ZYO7We` |
+| Hip Hop | DENİZ TÜZEL |  | `1rv8bn0V9k7ShyVdtL7RLngFlO9jL87x_` |
 | Hip Hop | DESEN SARAÇOĞLU |  | `1-O_E5BXzRVOMXY5fLF89XR5_u6-HA4C_` |
+| Hip Hop | EMRE KALFA |  | `1JmOglX_-z1GqeiC8mP5Sl0LneUIShXMA` |
+| Hip Hop | FİDEM GÜNDÜZ |  | `1AtDPF9xvbLVocUE0yb2u2T7SBjbc6zm8` |
 | Hip Hop | FLOW BABAANNE SHOW |  | `1vshwThIaNXlSj7y54ZtlyvVNAVkXxNN-` |
 | Hip Hop | FURKAN COŞKUN (SİNCAP) |  | `1O0TKhXsWH_p6-U0FjnB2Xnk9mNGlpLkf` |
 | Hip Hop | GİZEM NUR ÖZMEN |  | `1PmXy1gbFbYFoHMsCqen-1IwaWgkemv3J` |
@@ -148,6 +153,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **173** afiş, *
 | Salsa | MURAT DUMAN |  | `1MPcTavI8I6vFRtrL06iXckpdlaN3xOeG` |
 | Salsa | NINA & ZERJON | ☑️ | `1whMRqQ0wkvgfIJQ3ckJbXWvCHp3KriMF` |
 | Salsa | OĞULCAN KALAYCI |  | `1w_zt-Hf8RXyKz7-Fr9oZtZyD1dVy_JPM` |
+| Salsa | ONUR TURAN |  | `1B_lLr3m5t2rnSElKN7F88IGiELlsrO7C` |
 | Salsa | RADU MANOLE | ☑️ | `1peoNhee-hZFqKBbqr6eu049P6oUvRezi` |
 | Salsa | RAŞİT BEYLER | ☑️ | `1H61vqdB-9w1v4GQ8zIG-BUUhEb3RYUDH` |
 | Salsa | SAMET & DİLARA |  | `1dzcK1QjJg2D3OrhnbKBbyCEJP1f1Ijvw` |
