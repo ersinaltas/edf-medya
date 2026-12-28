@@ -9,6 +9,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **188** afiş, *
 | Bachata | ALİ & BUSE |  | `1K2wrzHpqqeHF1Dn9NLqM0cviLGil-IJ8` |
 | Bachata | ALİ ABAK |  | `1hPiRxv8w_Ttd_1YU6tU6Nt0es1PIOvZf` |
 | Bachata | ALİ FIRAT & ECEM NUR |  | `1WIWeWewpFsYTGoKJs11fhuxwNL2R3kIh` |
+| Bachata | ALİ TOPTAŞ |  | `1uMvksTuaHv5DjSAXTLaITCeIyo2ecg8n` |
 | Bachata | ANIL & EDA |  | `10f09HZJXKreWNHcoW09424Dllv7oCMHu` |
 | Bachata | ARİF & TUANİTA |  | `1zFSkDQ1sYZZq2_gna3VK0TiarVO0tcOM` |
 | Bachata | ATAKAN YAR |  | `1bRtqdjVUH5uvke44zWF36sJGWgsXE_c-` |
@@ -50,7 +51,6 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **188** afiş, *
 | Bachata | STEPHANIE LUCERO | ☑️ | `1pjYlEjTUwgK9pBOCkB2iLlgX2o1-i3Xt` |
 | Bachata | TONIO KAN | ☑️ | `13-ZI7NpisI2Lwu61lmg8oKDbSgf6WGv7` |
 | Bachata | UTKU & GÖZDE |  | `1t4QI2lqILBRAxdEkOXSbAsBHT5b5rBTY` |
-| Bachata | ÜZÜMLÜ |  | `1WW4wVFBgI3aUJE3zdvxcoXOpLwZvzXUT` |
 | Bachata | YALÇIN ÇOBAN |  | `1C-rEbjpw8ZLgFyGHTPcPxl1-B6RnhNuk` |
 | Bachata | YİĞİTCAN & GİZEM |  | `1BSITyb1eKW-Ikmkz6jlxHxZCM4K1UKWk` |
 | DJ | DJ ALP |  | `1TQuIdCrRkLtdRb2fSomKC6G39TAjoXcK` |
