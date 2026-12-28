@@ -1,6 +1,6 @@
 # EDF 2027 Artist Listesi
 
-Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **179** afiş, **32** öne çıkan.
+Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **184** afiş, **32** öne çıkan.
 
 | Branş | Artist | Öne çıkan | Drive ID |
 |---|---|---|---|
@@ -10,6 +10,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **179** afiş, *
 | Bachata | ALİ ABAK |  | `1hPiRxv8w_Ttd_1YU6tU6Nt0es1PIOvZf` |
 | Bachata | ALİ FIRAT & ECEM NUR |  | `1WIWeWewpFsYTGoKJs11fhuxwNL2R3kIh` |
 | Bachata | ANIL & EDA |  | `10f09HZJXKreWNHcoW09424Dllv7oCMHu` |
+| Bachata | ARİF & TUANİTA |  | `1zFSkDQ1sYZZq2_gna3VK0TiarVO0tcOM` |
 | Bachata | ATAKAN YAR |  | `1bRtqdjVUH5uvke44zWF36sJGWgsXE_c-` |
 | Bachata | AYŞE TEKİN | ☑️ | `1JRphCflxGjC0je423NEZkyDBfca0iI93` |
 | Bachata | BERKAY & HİLAL |  | `1KQbOkiGvOU0GrU38HXI0_H3Jv4627qvz` |
@@ -37,6 +38,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **179** afiş, *
 | Bachata | MERTCAN & BÜŞRA | ☑️ | `1XDE7LdUAu1Stmcv4xx3T9_wpwWa63ZbM` |
 | Bachata | MİNE & SERKAN |  | `1rDPnvfq9i6tbysTokWuON5HRHRa2q612` |
 | Bachata | MURATHAN ÇELİK |  | `1NvTfl0uUyxkj42a9eivjmz9o_1gCgr-p` |
+| Bachata | MUSTAFA ATEŞ |  | `1MdiRDpmamhF19Vms8c86pZR9VOMfVBV9` |
 | Bachata | ONURCAN & YAĞMUR | ☑️ | `1xoi7sQtW0syamnaDofV0nEgR1Y8gdlcQ` |
 | Bachata | OZAN & DİLAN |  | `11vk-u7P44t_R5fKMbc1f33iYPb2jWTce` |
 | Bachata | PINAR & AYKUTALP |  | `1qkZe-LapQ39H0fayE01w0Heyy5outl6c` |
@@ -46,7 +48,9 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **179** afiş, *
 | Bachata | STEPHANIE LUCERO | ☑️ | `1pjYlEjTUwgK9pBOCkB2iLlgX2o1-i3Xt` |
 | Bachata | TONIO KAN | ☑️ | `13-ZI7NpisI2Lwu61lmg8oKDbSgf6WGv7` |
 | Bachata | UTKU & GÖZDE |  | `1t4QI2lqILBRAxdEkOXSbAsBHT5b5rBTY` |
+| Bachata | ÜZÜMLÜ |  | `1WW4wVFBgI3aUJE3zdvxcoXOpLwZvzXUT` |
 | Bachata | YALÇIN ÇOBAN |  | `1C-rEbjpw8ZLgFyGHTPcPxl1-B6RnhNuk` |
+| Bachata | YİĞİTCAN & GİZEM |  | `1BSITyb1eKW-Ikmkz6jlxHxZCM4K1UKWk` |
 | DJ | DJ ALP |  | `1TQuIdCrRkLtdRb2fSomKC6G39TAjoXcK` |
 | DJ | DJ ANIL |  | `1x7jOITufszyfxfLOdqp0WuY2Fp08dtGY` |
 | DJ | DJ ARZU |  | `1sX-XS9Jf_4iuFDHPqPZoygBldBXGH5g4` |
@@ -69,7 +73,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **179** afiş, *
 | Heels | PELİNSU KÜÇÜKÇEŞME |  | `1fG-4KQUxUsOHpm3ebwrKTtIhLVth8lVU` |
 | Hip Hop | ARİFE AKKUŞ |  | `1Rd1CIPSsVyBzCGdxx_PpgTTwSWC3vWfy` |
 | Hip Hop | AZRA KORKMAZ |  | `1fC7K1-2xOEWMU_71xOvG4p97X3SSVzzN` |
-| Hip Hop | BİSER MUTLU | ☑️ | `1t7SAUewXRL_XWq4iisSKwwYex9WjlAXg` |
+| Hip Hop | BİSER MUTLU | ☑️ | `1mRt2qWQxkrMP9N2yR8ltMPWt7LuBBPKr` |
 | Hip Hop | CEM ULUĞTÜRKKAN |  | `1Zu2ydq0GH-DiCxQRmT7z49bIc6ZYO7We` |
 | Hip Hop | DENİZ TÜZEL |  | `1rv8bn0V9k7ShyVdtL7RLngFlO9jL87x_` |
 | Hip Hop | DESEN SARAÇOĞLU |  | `1-O_E5BXzRVOMXY5fLF89XR5_u6-HA4C_` |
@@ -144,6 +148,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **179** afiş, *
 | Salsa | GÖRKEM ÇİTİM |  | `1vdXfNIQQyXu_dv16B4F61Yy_i5MhKl86` |
 | Salsa | GÜLDEN MELEK | ☑️ | `1kvg-04Wj3XeTvow98SAjhjQAkVXw37UT` |
 | Salsa | HANDE & ERSİN | ☑️ | `1BHt6HyAAViWqD5kqHuQrC_XSa5613qSo` |
+| Salsa | ILGIM EZGİ ÖZMEN |  | `1YcBN9-yYIaUqgYX5yX1L8qHcbn9ccXTK` |
 | Salsa | JACOPO & LINDA | ☑️ | `1w_A7Lz7OcF32xxG--nL9Qnb_vHGAELES` |
 | Salsa | KÜBRA BACINOĞLU | ☑️ | `1ve87Qlwjvb-mqDAjj9xYW7VIvp38Df5a` |
 | Salsa | LARA & KAAN |  | `1q8VHTDZNrATkHfkRFFFWxKjzCIDTfOfx` |
