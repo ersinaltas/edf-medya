@@ -1,6 +1,6 @@
 # EDF 2027 Artist Listesi
 
-Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **184** afiş, **32** öne çıkan.
+Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **188** afiş, **33** öne çıkan.
 
 | Branş | Artist | Öne çıkan | Drive ID |
 |---|---|---|---|
@@ -31,6 +31,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **184** afiş, *
 | Bachata | KENAN AYDIN |  | `1RO5A4Ppu_J3Cd1rwMrnTfCAWXV1Qgu8_` |
 | Bachata | KEREM & SUDE | ☑️ | `19O1-9XiKyfnQt1UBeYkohasP3T0IDSep` |
 | Bachata | KUTSAL ZEREN |  | `1VBiIFx8vPoiIofQ_fHPDW5B2J-sqjSDT` |
+| Bachata | LOS SIENTOS |  | `1cEaa751RtspYTps04Xj4kwjYA3s0o5ZK` |
 | Bachata | MELİSA BAŞTÜRK |  | `1mpGdaaS2RzOW0UC2yVrLl_fnr0Q4UIRT` |
 | Bachata | MERT CAN & ECEMSU |  | `1_Shv7t0tYT09GYZlyCpmju-muFtyk5hJ` |
 | Bachata | MERT ERKUL |  | `1oKURx81hReH6Y0a1XHfkMGIN-31J5zSj` |
@@ -39,6 +40,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **184** afiş, *
 | Bachata | MİNE & SERKAN |  | `1rDPnvfq9i6tbysTokWuON5HRHRa2q612` |
 | Bachata | MURATHAN ÇELİK |  | `1NvTfl0uUyxkj42a9eivjmz9o_1gCgr-p` |
 | Bachata | MUSTAFA ATEŞ |  | `1MdiRDpmamhF19Vms8c86pZR9VOMfVBV9` |
+| Bachata | NUR & BAHADIR | ☑️ | `14FcysqIJrUSQbXj8nNU-IWjdDOfoRU_4` |
 | Bachata | ONURCAN & YAĞMUR | ☑️ | `1xoi7sQtW0syamnaDofV0nEgR1Y8gdlcQ` |
 | Bachata | OZAN & DİLAN |  | `11vk-u7P44t_R5fKMbc1f33iYPb2jWTce` |
 | Bachata | PINAR & AYKUTALP |  | `1qkZe-LapQ39H0fayE01w0Heyy5outl6c` |
@@ -151,6 +153,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **184** afiş, *
 | Salsa | ILGIM EZGİ ÖZMEN |  | `1YcBN9-yYIaUqgYX5yX1L8qHcbn9ccXTK` |
 | Salsa | JACOPO & LINDA | ☑️ | `1w_A7Lz7OcF32xxG--nL9Qnb_vHGAELES` |
 | Salsa | KÜBRA BACINOĞLU | ☑️ | `1ve87Qlwjvb-mqDAjj9xYW7VIvp38Df5a` |
+| Salsa | LA SABROSURA |  | `15_Ui7_232cn82OrGQ9nGTBZ5sVGV5bBt` |
 | Salsa | LARA & KAAN |  | `1q8VHTDZNrATkHfkRFFFWxKjzCIDTfOfx` |
 | Salsa | MAMBO WORLD DANCERS |  | `1nNeTFK9KSc7MOZEav5GdN39_-vqhHZj6` |
 | Salsa | MELİSA SAHRA KATILMIŞ |  | `1cyGAjOLpAVZMcawjkZvoXt3AfMiHPNcR` |
@@ -159,6 +162,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **184** afiş, *
 | Salsa | NINA & ZERJON | ☑️ | `1whMRqQ0wkvgfIJQ3ckJbXWvCHp3KriMF` |
 | Salsa | OĞULCAN KALAYCI |  | `1w_zt-Hf8RXyKz7-Fr9oZtZyD1dVy_JPM` |
 | Salsa | ONUR TURAN |  | `1B_lLr3m5t2rnSElKN7F88IGiELlsrO7C` |
+| Salsa | OZAN ONUR KURU |  | `1mCv_GxBfgn05V3CR8MnSR0G2UxOosvhG` |
 | Salsa | RADU MANOLE | ☑️ | `1peoNhee-hZFqKBbqr6eu049P6oUvRezi` |
 | Salsa | RAŞİT BEYLER | ☑️ | `1H61vqdB-9w1v4GQ8zIG-BUUhEb3RYUDH` |
 | Salsa | SAMET & DİLARA |  | `1dzcK1QjJg2D3OrhnbKBbyCEJP1f1Ijvw` |
