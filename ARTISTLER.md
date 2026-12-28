@@ -1,6 +1,6 @@
 # EDF 2027 Artist Listesi
 
-Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **188** afiş, **33** öne çıkan.
+Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **189** afiş, **33** öne çıkan.
 
 | Branş | Artist | Öne çıkan | Drive ID |
 |---|---|---|---|
@@ -49,6 +49,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **188** afiş, *
 | Bachata | SİMGE METİN |  | `1vY53RQXwu65jhvZTbIaWJdrSx7Tr0772` |
 | Bachata | SONGÜL YAŞAR |  | `1U3Wv-Dl2xdaPHUm3OSOneQDIlnI3U03Y` |
 | Bachata | STEPHANIE LUCERO | ☑️ | `1pjYlEjTUwgK9pBOCkB2iLlgX2o1-i3Xt` |
+| Bachata | TAMİR ALİYEV |  | `1YlzFh6vyGGtc0zCknSfFM32eml3MyyjO` |
 | Bachata | TONIO KAN | ☑️ | `13-ZI7NpisI2Lwu61lmg8oKDbSgf6WGv7` |
 | Bachata | UTKU & GÖZDE |  | `1t4QI2lqILBRAxdEkOXSbAsBHT5b5rBTY` |
 | Bachata | YALÇIN ÇOBAN |  | `1C-rEbjpw8ZLgFyGHTPcPxl1-B6RnhNuk` |
