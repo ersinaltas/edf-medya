@@ -1,6 +1,6 @@
 # EDF 2027 Artist Listesi
 
-Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **189** afiş, **33** öne çıkan.
+Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **191** afiş, **34** öne çıkan.
 
 | Branş | Artist | Öne çıkan | Drive ID |
 |---|---|---|---|
@@ -78,6 +78,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **189** afiş, *
 | Hip Hop | AZRA KORKMAZ |  | `1fC7K1-2xOEWMU_71xOvG4p97X3SSVzzN` |
 | Hip Hop | BİSER MUTLU | ☑️ | `1mRt2qWQxkrMP9N2yR8ltMPWt7LuBBPKr` |
 | Hip Hop | CEM ULUĞTÜRKKAN |  | `1Zu2ydq0GH-DiCxQRmT7z49bIc6ZYO7We` |
+| Hip Hop | DEADHOMIE$ | ☑️ | `1_U6jv-rVruSZOb6boB-gS5-hBahPPqpm` |
 | Hip Hop | DENİZ TÜZEL |  | `1rv8bn0V9k7ShyVdtL7RLngFlO9jL87x_` |
 | Hip Hop | DESEN SARAÇOĞLU |  | `1-O_E5BXzRVOMXY5fLF89XR5_u6-HA4C_` |
 | Hip Hop | EMRE KALFA |  | `1JmOglX_-z1GqeiC8mP5Sl0LneUIShXMA` |
@@ -164,6 +165,7 @@ Drive kaynağından otomatik üretilir, elle düzenleme. Toplam **189** afiş, *
 | Salsa | OĞULCAN KALAYCI |  | `1w_zt-Hf8RXyKz7-Fr9oZtZyD1dVy_JPM` |
 | Salsa | ONUR TURAN |  | `1B_lLr3m5t2rnSElKN7F88IGiELlsrO7C` |
 | Salsa | OZAN ONUR KURU |  | `1mCv_GxBfgn05V3CR8MnSR0G2UxOosvhG` |
+| Salsa | PARİNAZ |  | `1PpRHk-eqrLpiMvkF9Ll5_EWWi0GOn5-a` |
 | Salsa | RADU MANOLE | ☑️ | `1peoNhee-hZFqKBbqr6eu049P6oUvRezi` |
 | Salsa | RAŞİT BEYLER | ☑️ | `1H61vqdB-9w1v4GQ8zIG-BUUhEb3RYUDH` |
 | Salsa | SAMET & DİLARA |  | `1dzcK1QjJg2D3OrhnbKBbyCEJP1f1Ijvw` |
